@@ -20,8 +20,8 @@ export default function TeamSection() {
           </p>
         </div>
         
-        <div className="bg-white rounded-2xl border border-border p-8" data-testid="team-values">
-          <div className="grid md:grid-cols-3 gap-8">
+        <div className="bg-white rounded-2xl shadow-sm p-12" data-testid="team-values">
+          <div className="grid md:grid-cols-3 gap-12">
             <div className="text-center" data-testid="value-passion">
               <GraduationCap className="h-12 w-12 text-primary mb-4 mx-auto" />
               <h3 className="text-lg font-semibold text-foreground mb-2">Student Perspective</h3>

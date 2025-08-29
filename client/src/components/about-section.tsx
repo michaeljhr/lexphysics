@@ -26,15 +26,15 @@ export default function AboutSection() {
             </p>
             
             <div className="grid grid-cols-2 gap-6 pt-6">
-              <div className="text-center p-6 bg-white rounded-lg border border-border" data-testid="card-peer-tutoring">
-                <Users className="h-8 w-8 text-primary mb-3 mx-auto" />
-                <h4 className="font-semibold text-foreground">Peer-to-Peer Learning</h4>
-                <p className="text-sm text-muted-foreground">Students teaching students</p>
+              <div className="text-center p-8 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300" data-testid="card-peer-tutoring">
+                <Users className="h-12 w-12 text-primary mb-4 mx-auto" />
+                <h4 className="font-semibold text-foreground mb-2">Peer-to-Peer Learning</h4>
+                <p className="text-muted-foreground">Students teaching students</p>
               </div>
-              <div className="text-center p-6 bg-white rounded-lg border border-border" data-testid="card-local-community">
-                <GraduationCap className="h-8 w-8 text-secondary mb-3 mx-auto" />
-                <h4 className="font-semibold text-foreground">Community Focus</h4>
-                <p className="text-sm text-muted-foreground">Dedicated to local students</p>
+              <div className="text-center p-8 bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300" data-testid="card-local-community">
+                <GraduationCap className="h-12 w-12 text-primary mb-4 mx-auto" />
+                <h4 className="font-semibold text-foreground mb-2">Community Focus</h4>
+                <p className="text-muted-foreground">Dedicated to local students</p>
               </div>
             </div>
           </div>

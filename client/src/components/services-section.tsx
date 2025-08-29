@@ -16,7 +16,7 @@ export default function ServicesSection() {
         
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {/* Elementary Physics */}
-          <div className="bg-white p-8 rounded-xl border border-border hover:shadow-lg transition-shadow duration-300" data-testid="service-elementary">
+          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300" data-testid="service-elementary">
             <div className="text-center mb-6">
               <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Atom className="h-8 w-8 text-primary" />
@@ -48,7 +48,7 @@ export default function ServicesSection() {
           </div>
 
           {/* Middle School Physics */}
-          <div className="bg-white p-8 rounded-xl border border-border hover:shadow-lg transition-shadow duration-300" data-testid="service-middle">
+          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300" data-testid="service-middle">
             <div className="text-center mb-6">
               <div className="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                 <FlaskConical className="h-8 w-8 text-secondary" />
@@ -80,7 +80,7 @@ export default function ServicesSection() {
           </div>
 
           {/* High School Physics */}
-          <div className="bg-white p-8 rounded-xl border border-border hover:shadow-lg transition-shadow duration-300" data-testid="service-high">
+          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300" data-testid="service-high">
             <div className="text-center mb-6">
               <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Rocket className="h-8 w-8 text-accent" />
@@ -112,7 +112,7 @@ export default function ServicesSection() {
           </div>
 
           {/* AP Physics */}
-          <div className="bg-white p-8 rounded-xl border border-border hover:shadow-lg transition-shadow duration-300 md:col-span-2 lg:col-span-1" data-testid="service-ap">
+          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 md:col-span-2 lg:col-span-1" data-testid="service-ap">
             <div className="text-center mb-6">
               <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Medal className="h-8 w-8 text-primary" />
@@ -144,7 +144,7 @@ export default function ServicesSection() {
           </div>
 
           {/* Physics Competitions */}
-          <div className="bg-white p-8 rounded-xl border border-border hover:shadow-lg transition-shadow duration-300 md:col-span-2 lg:col-span-1" data-testid="service-competition">
+          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 md:col-span-2 lg:col-span-1" data-testid="service-competition">
             <div className="text-center mb-6">
               <div className="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Trophy className="h-8 w-8 text-secondary" />

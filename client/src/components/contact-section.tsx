@@ -133,7 +133,7 @@ export default function ContactSection() {
             </div>
           </div>
 
-          <div className="bg-white p-8 rounded-xl border border-border" data-testid="contact-form">
+          <div className="bg-white p-8 rounded-2xl shadow-sm" data-testid="contact-form">
             <h3 className="text-xl font-semibold text-foreground mb-6">Schedule a Consultation</h3>
             <Form {...form}>
               <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">

@@ -53,7 +53,7 @@ export default function Navigation() {
               </button>
               <Button 
                 onClick={() => scrollToSection('contact')}
-                className="bg-primary text-primary-foreground hover:bg-primary/90 transition-colors duration-200"
+                className="bg-primary text-primary-foreground hover:bg-primary/90 transition-colors duration-200 rounded-full px-6 py-2"
                 data-testid="button-contact"
               >
                 Get Started
@@ -101,7 +101,7 @@ export default function Navigation() {
               </button>
               <Button 
                 onClick={() => scrollToSection('contact')}
-                className="bg-primary text-primary-foreground hover:bg-primary/90 w-full mt-2"
+                className="bg-primary text-primary-foreground hover:bg-primary/90 w-full mt-2 rounded-full"
                 data-testid="button-mobile-contact"
               >
                 Get Started

@@ -15,7 +15,7 @@ export default function TestimonialsSection() {
         
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {/* Testimonial 1 */}
-          <div className="bg-white p-6 rounded-xl border border-border" data-testid="testimonial-alex">
+          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300" data-testid="testimonial-alex">
             <div className="flex items-center mb-4">
               <div className="flex text-accent">
                 {[...Array(5)].map((_, i) => (
@@ -40,7 +40,7 @@ export default function TestimonialsSection() {
           </div>
 
           {/* Testimonial 2 */}
-          <div className="bg-white p-6 rounded-xl border border-border" data-testid="testimonial-maria">
+          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300" data-testid="testimonial-maria">
             <div className="flex items-center mb-4">
               <div className="flex text-accent">
                 {[...Array(5)].map((_, i) => (
@@ -65,7 +65,7 @@ export default function TestimonialsSection() {
           </div>
 
           {/* Testimonial 3 */}
-          <div className="bg-white p-6 rounded-xl border border-border" data-testid="testimonial-david">
+          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300" data-testid="testimonial-david">
             <div className="flex items-center mb-4">
               <div className="flex text-accent">
                 {[...Array(5)].map((_, i) => (
@@ -90,7 +90,7 @@ export default function TestimonialsSection() {
           </div>
         </div>
 
-        <div className="mt-16 bg-white rounded-2xl border border-border p-8" data-testid="mission-statement">
+        <div className="mt-16 bg-white rounded-2xl shadow-sm p-12" data-testid="mission-statement">
           <div className="text-center">
             <h3 className="text-2xl font-semibold text-foreground mb-6" data-testid="heading-mission">
               Our Mission
