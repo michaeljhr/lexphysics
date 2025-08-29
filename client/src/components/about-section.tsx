@@ -40,14 +40,7 @@ export default function AboutSection() {
           </div>
           
           <div className="space-y-6">
-            <img 
-              src="https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=500" 
-              alt="Physics classroom with equations on whiteboard" 
-              className="rounded-xl shadow-lg w-full"
-              data-testid="img-classroom"
-            />
-            
-            <div className="bg-white p-6 rounded-xl border border-border" data-testid="card-approach">
+            <div className="bg-white p-8 rounded-2xl shadow-sm" data-testid="card-approach">
               <h4 className="text-xl font-semibold text-foreground mb-4">Our Approach</h4>
               <ul className="space-y-3">
                 <li className="flex items-start" data-testid="approach-item-1">
