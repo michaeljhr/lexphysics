@@ -6,10 +6,10 @@ export default function TestimonialsSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4" data-testid="heading-testimonials">
-            Student Success Stories
+            What Students Say
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto" data-testid="text-testimonials-subtitle">
-            Hear from students and parents about their transformative physics learning experience
+            Feedback from students who've worked with our team
           </p>
         </div>
         
@@ -24,7 +24,7 @@ export default function TestimonialsSection() {
               </div>
             </div>
             <p className="text-muted-foreground mb-4 italic">
-              "LexPhysics helped me go from struggling with basic concepts to scoring a 5 on AP Physics C. The personalized attention and clear explanations made all the difference."
+              "The tutors at LexPhysics really understand what it's like to be a student. They explained concepts in a way that finally made sense to me."
             </p>
             <div className="flex items-center">
               <img 
@@ -33,8 +33,8 @@ export default function TestimonialsSection() {
                 className="w-12 h-12 rounded-full mr-3 object-cover"
               />
               <div>
-                <div className="font-semibold text-foreground">Alex Chen</div>
-                <div className="text-sm text-muted-foreground">AP Physics C Student</div>
+                <div className="font-semibold text-foreground">Alex C.</div>
+                <div className="text-sm text-muted-foreground">Junior, Local High School</div>
               </div>
             </div>
           </div>
@@ -49,7 +49,7 @@ export default function TestimonialsSection() {
               </div>
             </div>
             <p className="text-muted-foreground mb-4 italic">
-              "My daughter was intimidated by physics until she started with LexPhysics. Now she's considering a physics major in college! The instructors are patient and encouraging."
+              "Working with LexPhysics helped me feel more confident in physics class. The peer-to-peer approach made learning less intimidating."
             </p>
             <div className="flex items-center">
               <img 
@@ -58,8 +58,8 @@ export default function TestimonialsSection() {
                 className="w-12 h-12 rounded-full mr-3 object-cover"
               />
               <div>
-                <div className="font-semibold text-foreground">Maria Rodriguez</div>
-                <div className="text-sm text-muted-foreground">Parent</div>
+                <div className="font-semibold text-foreground">Sarah M.</div>
+                <div className="text-sm text-muted-foreground">Sophomore, Local High School</div>
               </div>
             </div>
           </div>
@@ -74,7 +74,7 @@ export default function TestimonialsSection() {
               </div>
             </div>
             <p className="text-muted-foreground mb-4 italic">
-              "Thanks to LexPhysics competition prep, I qualified for the International Physics Olympiad. The advanced problem-solving techniques were invaluable."
+              "The competition prep sessions helped me improve my problem-solving speed and accuracy. Great practice for physics contests."
             </p>
             <div className="flex items-center">
               <img 
@@ -83,36 +83,22 @@ export default function TestimonialsSection() {
                 className="w-12 h-12 rounded-full mr-3 object-cover"
               />
               <div>
-                <div className="font-semibold text-foreground">David Kim</div>
-                <div className="text-sm text-muted-foreground">Physics Olympiad Qualifier</div>
+                <div className="font-semibold text-foreground">David L.</div>
+                <div className="text-sm text-muted-foreground">Senior, Local High School</div>
               </div>
             </div>
           </div>
         </div>
 
-        <div className="mt-16 bg-white rounded-2xl border border-border p-8" data-testid="results-showcase">
+        <div className="mt-16 bg-white rounded-2xl border border-border p-8" data-testid="mission-statement">
           <div className="text-center">
-            <h3 className="text-2xl font-semibold text-foreground mb-6" data-testid="heading-results">
-              Our Results Speak for Themselves
+            <h3 className="text-2xl font-semibold text-foreground mb-6" data-testid="heading-mission">
+              Our Mission
             </h3>
-            <div className="grid md:grid-cols-4 gap-6">
-              <div className="text-center" data-testid="result-improve">
-                <div className="text-3xl font-bold text-primary mb-2">95%</div>
-                <div className="text-muted-foreground">Students Improve Grades</div>
-              </div>
-              <div className="text-center" data-testid="result-average">
-                <div className="text-3xl font-bold text-secondary mb-2">4.8</div>
-                <div className="text-muted-foreground">Average AP Score</div>
-              </div>
-              <div className="text-center" data-testid="result-score">
-                <div className="text-3xl font-bold text-accent mb-2">85%</div>
-                <div className="text-muted-foreground">Score 4+ on AP Exams</div>
-              </div>
-              <div className="text-center" data-testid="result-qualifiers">
-                <div className="text-3xl font-bold text-primary mb-2">50+</div>
-                <div className="text-muted-foreground">Competition Qualifiers</div>
-              </div>
-            </div>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              We believe that every student can succeed in physics with the right support and approach. 
+              As students ourselves, we're passionate about making physics more accessible and enjoyable for our community.
+            </p>
           </div>
         </div>
       </div>

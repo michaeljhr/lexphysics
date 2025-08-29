@@ -19,22 +19,22 @@ export default function AboutSection() {
               Our Mission
             </h3>
             <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-mission-1">
-              At LexPhysics, we believe that every student can excel in physics with the right guidance and resources. Our organization was founded to bridge the gap between complex physics concepts and student understanding, providing personalized tutoring and comprehensive study materials.
+              LexPhysics was founded by passionate high school students who excel in physics and want to share their knowledge with our local community. We understand the challenges students face because we've been there ourselves.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-mission-2">
-              We specialize in supporting students from elementary through high school levels, including Advanced Placement (AP) Physics courses and physics competition preparation. Our expert instructors bring years of teaching experience and advanced degrees in physics and related fields.
+              Our peer-to-peer approach creates a comfortable learning environment where students feel understood. We specialize in middle school through high school physics, including AP Physics preparation and competition training.
             </p>
             
             <div className="grid grid-cols-2 gap-6 pt-6">
-              <div className="text-center p-6 bg-white rounded-lg border border-border" data-testid="card-expert-instructors">
-                <GraduationCap className="h-8 w-8 text-primary mb-3 mx-auto" />
-                <h4 className="font-semibold text-foreground">Expert Instructors</h4>
-                <p className="text-sm text-muted-foreground">PhD-level physics educators</p>
+              <div className="text-center p-6 bg-white rounded-lg border border-border" data-testid="card-peer-tutoring">
+                <Users className="h-8 w-8 text-primary mb-3 mx-auto" />
+                <h4 className="font-semibold text-foreground">Peer-to-Peer Learning</h4>
+                <p className="text-sm text-muted-foreground">Students teaching students</p>
               </div>
-              <div className="text-center p-6 bg-white rounded-lg border border-border" data-testid="card-personalized-learning">
-                <Users className="h-8 w-8 text-secondary mb-3 mx-auto" />
-                <h4 className="font-semibold text-foreground">Personalized Learning</h4>
-                <p className="text-sm text-muted-foreground">Tailored to each student's needs</p>
+              <div className="text-center p-6 bg-white rounded-lg border border-border" data-testid="card-local-community">
+                <GraduationCap className="h-8 w-8 text-secondary mb-3 mx-auto" />
+                <h4 className="font-semibold text-foreground">Community Focus</h4>
+                <p className="text-sm text-muted-foreground">Dedicated to local students</p>
               </div>
             </div>
           </div>

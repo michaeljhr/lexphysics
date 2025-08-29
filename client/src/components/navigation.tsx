@@ -31,13 +31,6 @@ export default function Navigation() {
           <div className="hidden md:block">
             <div className="ml-10 flex items-baseline space-x-8">
               <button 
-                onClick={() => scrollToSection('home')}
-                className="text-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium"
-                data-testid="link-home"
-              >
-                Home
-              </button>
-              <button 
                 onClick={() => scrollToSection('about')}
                 className="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium"
                 data-testid="link-about"
@@ -49,14 +42,7 @@ export default function Navigation() {
                 className="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium"
                 data-testid="link-services"
               >
-                Services
-              </button>
-              <button 
-                onClick={() => scrollToSection('materials')}
-                className="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium"
-                data-testid="link-materials"
-              >
-                Materials
+                Tutoring
               </button>
               <button 
                 onClick={() => scrollToSection('team')}
@@ -65,19 +51,12 @@ export default function Navigation() {
               >
                 Team
               </button>
-              <button 
-                onClick={() => scrollToSection('testimonials')}
-                className="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium"
-                data-testid="link-testimonials"
-              >
-                Success Stories
-              </button>
               <Button 
                 onClick={() => scrollToSection('contact')}
                 className="bg-primary text-primary-foreground hover:bg-primary/90 transition-colors duration-200"
                 data-testid="button-contact"
               >
-                Contact Us
+                Get Started
               </Button>
             </div>
           </div>
@@ -100,13 +79,6 @@ export default function Navigation() {
           <div className="md:hidden" data-testid="nav-mobile">
             <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t border-border">
               <button 
-                onClick={() => scrollToSection('home')}
-                className="block text-foreground hover:text-primary px-3 py-2 text-base font-medium w-full text-left"
-                data-testid="link-mobile-home"
-              >
-                Home
-              </button>
-              <button 
                 onClick={() => scrollToSection('about')}
                 className="block text-muted-foreground hover:text-primary px-3 py-2 text-base font-medium w-full text-left"
                 data-testid="link-mobile-about"
@@ -118,14 +90,7 @@ export default function Navigation() {
                 className="block text-muted-foreground hover:text-primary px-3 py-2 text-base font-medium w-full text-left"
                 data-testid="link-mobile-services"
               >
-                Services
-              </button>
-              <button 
-                onClick={() => scrollToSection('materials')}
-                className="block text-muted-foreground hover:text-primary px-3 py-2 text-base font-medium w-full text-left"
-                data-testid="link-mobile-materials"
-              >
-                Materials
+                Tutoring
               </button>
               <button 
                 onClick={() => scrollToSection('team')}
@@ -134,19 +99,12 @@ export default function Navigation() {
               >
                 Team
               </button>
-              <button 
-                onClick={() => scrollToSection('testimonials')}
-                className="block text-muted-foreground hover:text-primary px-3 py-2 text-base font-medium w-full text-left"
-                data-testid="link-mobile-testimonials"
-              >
-                Success Stories
-              </button>
               <Button 
                 onClick={() => scrollToSection('contact')}
                 className="bg-primary text-primary-foreground hover:bg-primary/90 w-full mt-2"
                 data-testid="button-mobile-contact"
               >
-                Contact Us
+                Get Started
               </Button>
             </div>
           </div>

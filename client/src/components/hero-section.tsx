@@ -20,11 +20,11 @@ export default function HeroSection() {
             <div className="space-y-8">
               <div className="space-y-4">
                 <h1 className="text-4xl md:text-6xl font-bold leading-tight" data-testid="heading-hero">
-                  Master Physics with{" "}
-                  <span className="text-accent">Expert Guidance</span>
+                  Excellence in{" "}
+                  <span className="text-accent">Physics Education</span>
                 </h1>
                 <p className="text-xl text-blue-100 leading-relaxed" data-testid="text-hero-description">
-                  From elementary concepts to AP Physics and competition prep, LexPhysics provides personalized tutoring and comprehensive study materials to help students excel in physics.
+                  High school students passionate about physics, dedicated to helping our community excel through personalized tutoring and quality educational support.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
@@ -33,30 +33,16 @@ export default function HeroSection() {
                   className="bg-accent hover:bg-accent/90 text-accent-foreground px-8 py-4 rounded-lg font-semibold text-lg transition-colors duration-200"
                   data-testid="button-start-learning"
                 >
-                  Start Learning Today
+                  Get Started
                 </Button>
                 <Button 
-                  onClick={() => scrollToSection('services')}
+                  onClick={() => scrollToSection('about')}
                   variant="outline"
                   className="border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-4 rounded-lg font-semibold text-lg transition-colors duration-200"
-                  data-testid="button-explore-services"
+                  data-testid="button-learn-more"
                 >
-                  Explore Services
+                  Learn More
                 </Button>
-              </div>
-              <div className="grid grid-cols-3 gap-8 pt-8">
-                <div className="text-center" data-testid="stat-students">
-                  <div className="text-3xl font-bold text-accent">500+</div>
-                  <div className="text-blue-100">Students Helped</div>
-                </div>
-                <div className="text-center" data-testid="stat-success">
-                  <div className="text-3xl font-bold text-accent">95%</div>
-                  <div className="text-blue-100">Success Rate</div>
-                </div>
-                <div className="text-center" data-testid="stat-experience">
-                  <div className="text-3xl font-bold text-accent">10+</div>
-                  <div className="text-blue-100">Years Experience</div>
-                </div>
               </div>
             </div>
             <div className="lg:flex justify-center">
