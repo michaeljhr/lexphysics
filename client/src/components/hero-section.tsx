@@ -1,16 +1,7 @@
 import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
 
 export default function HeroSection() {
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      const offsetTop = element.offsetTop - 80;
-      window.scrollTo({
-        top: offsetTop,
-        behavior: 'smooth'
-      });
-    }
-  };
 
   return (
     <section id="home" className="pt-16" data-testid="section-hero">
@@ -28,13 +19,14 @@ export default function HeroSection() {
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Button 
-                  onClick={() => scrollToSection('about')}
-                  className="bg-white text-primary hover:bg-white/95 px-8 py-4 rounded-xl font-medium text-lg transition-all duration-200 shadow-lg hover:shadow-xl"
-                  data-testid="button-learn-more"
-                >
-                  Learn More
-                </Button>
+                <Link href="/about">
+                  <Button 
+                    className="bg-white text-primary hover:bg-white/95 px-8 py-4 rounded-xl font-medium text-lg transition-all duration-200 shadow-lg hover:shadow-xl"
+                    data-testid="button-learn-more"
+                  >
+                    Learn More
+                  </Button>
+                </Link>
               </div>
             </div>
           </div>
