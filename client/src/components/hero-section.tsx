@@ -19,7 +19,7 @@ export default function HeroSection() {
                 </p>
               </div>
               <div className="flex justify-center pt-4">
-                <Link href="/tutoring">
+                <Link href="/contact">
                   <Button 
                     className="bg-white/95 text-gray-800 hover:bg-white hover:scale-105 px-12 py-6 rounded-2xl font-semibold text-xl transition-all duration-300 shadow-xl hover:shadow-2xl border border-white/20 backdrop-blur-sm"
                     data-testid="button-learn-more"
