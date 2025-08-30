@@ -10,7 +10,7 @@ export default function HeroSection() {
       <div className="absolute top-40 right-20 w-24 h-24 bg-gradient-to-br from-yellow-200 to-amber-200 rounded-full opacity-30 blur-lg"></div>
       <div className="absolute bottom-20 left-1/4 w-16 h-16 bg-gradient-to-br from-amber-300 to-yellow-400 rounded-full opacity-25 blur-md"></div>
       
-      <div className="bg-white relative z-10 rounded-b-[2.5rem] shadow-lg">
+      <div className="bg-white relative z-10 rounded-b-[4rem] shadow-lg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
           <div className="text-center max-w-4xl mx-auto">
             <div className="space-y-10">
