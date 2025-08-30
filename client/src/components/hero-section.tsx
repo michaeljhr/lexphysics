@@ -12,16 +12,16 @@ export default function HeroSection() {
               <div className="space-y-4">
                 <h1 className="text-4xl md:text-6xl font-bold leading-tight" data-testid="heading-hero">
                   Excellence in{" "}
-                  <span className="text-white">Physics Education</span>
+                  <span className="text-secondary">Physics Education</span>
                 </h1>
-                <p className="text-xl text-white/90 leading-relaxed" data-testid="text-hero-description">
+                <p className="text-xl text-secondary/90 leading-relaxed" data-testid="text-hero-description">
                   High school students passionate about physics, dedicated to helping our community excel through personalized tutoring and quality educational support.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/about">
                   <Button 
-                    className="bg-white text-primary hover:bg-white/95 px-8 py-4 rounded-xl font-medium text-lg transition-all duration-200 shadow-lg hover:shadow-xl"
+                    className="bg-secondary text-white hover:bg-secondary/90 px-8 py-4 rounded-xl font-medium text-lg transition-all duration-200 shadow-lg hover:shadow-xl"
                     data-testid="button-learn-more"
                   >
                     Learn More

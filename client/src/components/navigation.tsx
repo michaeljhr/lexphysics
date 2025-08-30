@@ -16,7 +16,13 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
             <div className="flex-shrink-0">
-              <Link href="/" className="text-2xl font-bold text-primary hover:text-primary/90 transition-colors" data-testid="logo-main">LexPhysics</Link>
+              <Link href="/" className="flex items-center hover:opacity-90 transition-opacity" data-testid="logo-main">
+                <img 
+                  src="@assets/lexphysics_1756515863911.PNG" 
+                  alt="LexPhysics Logo" 
+                  className="h-10 w-auto"
+                />
+              </Link>
             </div>
           </div>
           
@@ -25,28 +31,28 @@ export default function Navigation() {
             <div className="ml-10 flex items-baseline space-x-8">
               <Link 
                 href="/about"
-                className="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium"
+                className="text-muted-foreground hover:text-accent transition-colors duration-200 px-3 py-2 text-sm font-medium"
                 data-testid="link-about"
               >
                 About
               </Link>
               <Link 
                 href="/tutoring"
-                className="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium"
+                className="text-muted-foreground hover:text-accent transition-colors duration-200 px-3 py-2 text-sm font-medium"
                 data-testid="link-services"
               >
                 Tutoring
               </Link>
               <Link 
                 href="/team"
-                className="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium"
+                className="text-muted-foreground hover:text-accent transition-colors duration-200 px-3 py-2 text-sm font-medium"
                 data-testid="link-team"
               >
                 Team
               </Link>
               <Link href="/contact">
                 <Button 
-                  className="bg-primary text-primary-foreground hover:bg-primary/90 transition-colors duration-200 rounded-full px-6 py-2"
+                  className="bg-accent text-accent-foreground hover:bg-accent/90 transition-colors duration-200 rounded-full px-6 py-2"
                   data-testid="button-contact"
                 >
                   Get Started
@@ -75,7 +81,7 @@ export default function Navigation() {
               <Link 
                 href="/about"
                 onClick={closeMobileMenu}
-                className="block text-muted-foreground hover:text-primary px-3 py-2 text-base font-medium w-full text-left"
+                className="block text-muted-foreground hover:text-accent px-3 py-2 text-base font-medium w-full text-left"
                 data-testid="link-mobile-about"
               >
                 About
@@ -83,7 +89,7 @@ export default function Navigation() {
               <Link 
                 href="/tutoring"
                 onClick={closeMobileMenu}
-                className="block text-muted-foreground hover:text-primary px-3 py-2 text-base font-medium w-full text-left"
+                className="block text-muted-foreground hover:text-accent px-3 py-2 text-base font-medium w-full text-left"
                 data-testid="link-mobile-services"
               >
                 Tutoring
@@ -91,14 +97,14 @@ export default function Navigation() {
               <Link 
                 href="/team"
                 onClick={closeMobileMenu}
-                className="block text-muted-foreground hover:text-primary px-3 py-2 text-base font-medium w-full text-left"
+                className="block text-muted-foreground hover:text-accent px-3 py-2 text-base font-medium w-full text-left"
                 data-testid="link-mobile-team"
               >
                 Team
               </Link>
               <Link href="/contact" onClick={closeMobileMenu}>
                 <Button 
-                  className="bg-primary text-primary-foreground hover:bg-primary/90 w-full mt-2 rounded-full"
+                  className="bg-accent text-accent-foreground hover:bg-accent/90 w-full mt-2 rounded-full"
                   data-testid="button-mobile-contact"
                 >
                   Get Started

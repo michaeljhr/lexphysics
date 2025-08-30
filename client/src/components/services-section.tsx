@@ -18,8 +18,8 @@ export default function ServicesSection() {
           {/* Elementary Physics */}
           <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300" data-testid="service-elementary">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Atom className="h-8 w-8 text-primary" />
+              <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Atom className="h-8 w-8 text-accent" />
               </div>
               <h3 className="text-xl font-semibold text-foreground mb-2">Elementary Physics</h3>
               <p className="text-muted-foreground">Grades 3-6</p>
@@ -42,7 +42,7 @@ export default function ServicesSection() {
                 Building scientific curiosity
               </li>
             </ul>
-            <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90" data-testid="button-elementary">
+            <Button className="w-full bg-accent text-accent-foreground hover:bg-accent/90" data-testid="button-elementary">
               Learn More
             </Button>
           </div>
@@ -114,8 +114,8 @@ export default function ServicesSection() {
           {/* AP Physics */}
           <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 md:col-span-2 lg:col-span-1" data-testid="service-ap">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Medal className="h-8 w-8 text-primary" />
+              <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Medal className="h-8 w-8 text-accent" />
               </div>
               <h3 className="text-xl font-semibold text-foreground mb-2">AP Physics</h3>
               <p className="text-muted-foreground">AP Physics 1, 2, C</p>
@@ -138,7 +138,7 @@ export default function ServicesSection() {
                 Laboratory report writing
               </li>
             </ul>
-            <Button className="w-full bg-primary text-primary-foreground hover:bg-primary/90" data-testid="button-ap">
+            <Button className="w-full bg-accent text-accent-foreground hover:bg-accent/90" data-testid="button-ap">
               Learn More
             </Button>
           </div>
