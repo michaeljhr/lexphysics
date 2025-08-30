@@ -21,7 +21,7 @@ export default function Navigation() {
                 <img 
                   src={logoImage} 
                   alt="LexPhysics Logo" 
-                  className="h-20 w-auto"
+                  className="h-20 w-auto rounded-xl"
                 />
               </Link>
             </div>
