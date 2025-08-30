@@ -90,7 +90,19 @@
 }
 
 .gradient-bg {
-  background: linear-gradient(135deg, hsl(45 85% 55%) 0%, hsl(40 70% 60%) 100%);
+  background: linear-gradient(135deg, hsl(45 75% 65%) 0%, hsl(40 65% 55%) 50%, hsl(35 55% 45%) 100%);
+  position: relative;
+}
+
+.gradient-bg::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.02));
+  border-radius: 0 0 2.5rem 2.5rem;
 }
 
 .logo-gradient {
