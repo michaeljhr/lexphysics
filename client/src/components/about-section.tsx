@@ -19,7 +19,7 @@ export default function AboutSection() {
               Our Mission
             </h3>
             <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-mission-1">
-              We aim to provide students of any background with a space to explore physics beyond the classroom, whether through exploring real life applications or solving Olympiad level problems. We offer tutoring for any level of students between K-12. Whether it is middle school physics, AP Physics, or even Physics Olympiad, we are able to provide structured, experienced guidance towards success.
+              We aim to provide students of any background with a space to explore physics beyond the classroom, whether through exploring real life applications or solving Olympiad level problems. We offer tutoring for any level of students between K-12. Whether it is middle school physics, AP Physics, or even Physics Olympiad, we are able to provide structured, experienced guidance to reach students' goals.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-mission-2">
               Our peer-to-peer approach creates a comfortable learning environment where students feel understood. We specialize in middle school through high school physics, including AP Physics preparation and competition training.
