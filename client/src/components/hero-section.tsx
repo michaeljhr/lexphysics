@@ -15,13 +15,13 @@ export default function HeroSection() {
                   <span className="text-secondary">Physics</span>
                 </h1>
                 <p className="text-xl text-secondary/90 leading-relaxed" data-testid="text-hero-description">
-                  High school students passionate about physics, dedicated to helping our community excel through personalized tutoring and quality educational support.
+                  We aim to provide students of any background with a place to explore physics beyond the classroom, whether through exploring real life applications or solving Olympiad level problems.
                 </p>
               </div>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/about">
+              <div className="flex justify-center">
+                <Link href="/tutoring">
                   <Button 
-                    className="bg-secondary text-white hover:bg-secondary/90 px-8 py-4 rounded-xl font-medium text-lg transition-all duration-200 shadow-lg hover:shadow-xl"
+                    className="bg-secondary text-white hover:bg-secondary/90 px-12 py-6 rounded-xl font-medium text-xl transition-all duration-200 shadow-lg hover:shadow-xl"
                     data-testid="button-learn-more"
                   >
                     Learn More
