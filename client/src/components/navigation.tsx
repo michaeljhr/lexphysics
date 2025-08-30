@@ -18,7 +18,7 @@ export default function Navigation() {
             <div className="flex-shrink-0">
               <Link href="/" className="flex items-center hover:opacity-90 transition-opacity" data-testid="logo-main">
                 <img 
-                  src="@assets/lexphysics_1756515863911.PNG" 
+                  src="@assets/lexphysics_1756518304109.PNG" 
                   alt="LexPhysics Logo" 
                   className="h-10 w-auto"
                 />
