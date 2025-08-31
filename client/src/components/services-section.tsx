@@ -14,11 +14,11 @@ export default function ServicesSection() {
           </p>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {/* Elementary Physics */}
-          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300" data-testid="service-elementary">
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="service-elementary">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
                 <Atom className="h-8 w-8 text-accent" />
               </div>
               <h3 className="text-xl font-semibold text-foreground mb-2">Elementary Physics</h3>
@@ -48,10 +48,10 @@ export default function ServicesSection() {
           </div>
 
           {/* Middle School Physics */}
-          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300" data-testid="service-middle">
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="service-middle">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                <FlaskConical className="h-8 w-8 text-secondary" />
+              <div className="w-16 h-16 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
+                <FlaskConical className="h-8 w-8 text-accent" />
               </div>
               <h3 className="text-xl font-semibold text-foreground mb-2">Middle School Physics</h3>
               <p className="text-muted-foreground">Grades 7-8</p>
@@ -74,15 +74,15 @@ export default function ServicesSection() {
                 Laboratory skills development
               </li>
             </ul>
-            <Button className="w-full bg-secondary text-secondary-foreground hover:bg-secondary/90" data-testid="button-middle">
+            <Button className="w-full bg-accent text-accent-foreground hover:bg-accent/90" data-testid="button-middle">
               Learn More
             </Button>
           </div>
 
           {/* High School Physics */}
-          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300" data-testid="service-high">
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="service-high">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
                 <Rocket className="h-8 w-8 text-accent" />
               </div>
               <h3 className="text-xl font-semibold text-foreground mb-2">High School Physics</h3>
@@ -112,9 +112,9 @@ export default function ServicesSection() {
           </div>
 
           {/* AP Physics */}
-          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 md:col-span-2 lg:col-span-1" data-testid="service-ap">
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group md:col-span-2 lg:col-span-1" data-testid="service-ap">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+              <div className="w-16 h-16 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
                 <Medal className="h-8 w-8 text-accent" />
               </div>
               <h3 className="text-xl font-semibold text-foreground mb-2">AP Physics</h3>
@@ -144,10 +144,10 @@ export default function ServicesSection() {
           </div>
 
           {/* Physics Competitions */}
-          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 md:col-span-2 lg:col-span-1" data-testid="service-competition">
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group md:col-span-2 lg:col-span-1" data-testid="service-competition">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Trophy className="h-8 w-8 text-secondary" />
+              <div className="w-16 h-16 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
+                <Trophy className="h-8 w-8 text-accent" />
               </div>
               <h3 className="text-xl font-semibold text-foreground mb-2">Competition Prep</h3>
               <p className="text-muted-foreground">Physics Olympiad, F=ma</p>
@@ -170,7 +170,7 @@ export default function ServicesSection() {
                 Olympiad-level concepts
               </li>
             </ul>
-            <Button className="w-full bg-secondary text-secondary-foreground hover:bg-secondary/90" data-testid="button-competition">
+            <Button className="w-full bg-accent text-accent-foreground hover:bg-accent/90" data-testid="button-competition">
               Learn More
             </Button>
           </div>
