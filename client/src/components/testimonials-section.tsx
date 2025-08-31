@@ -13,9 +13,9 @@ export default function TestimonialsSection() {
           </p>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {/* Testimonial 1 */}
-          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300" data-testid="testimonial-alex">
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="testimonial-alex">
             <div className="flex items-center mb-4">
               <div className="flex text-accent">
                 {[...Array(5)].map((_, i) => (
@@ -23,7 +23,7 @@ export default function TestimonialsSection() {
                 ))}
               </div>
             </div>
-            <p className="text-muted-foreground mb-4 italic">
+            <p className="text-muted-foreground mb-6 italic leading-relaxed">
               "The tutors at LexPhysics really understand what it's like to be a student. They explained concepts in a way that finally made sense to me."
             </p>
             <div className="flex items-center">
@@ -40,7 +40,7 @@ export default function TestimonialsSection() {
           </div>
 
           {/* Testimonial 2 */}
-          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300" data-testid="testimonial-maria">
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="testimonial-maria">
             <div className="flex items-center mb-4">
               <div className="flex text-accent">
                 {[...Array(5)].map((_, i) => (
@@ -48,7 +48,7 @@ export default function TestimonialsSection() {
                 ))}
               </div>
             </div>
-            <p className="text-muted-foreground mb-4 italic">
+            <p className="text-muted-foreground mb-6 italic leading-relaxed">
               "Working with LexPhysics helped me feel more confident in physics class. The peer-to-peer approach made learning less intimidating."
             </p>
             <div className="flex items-center">
@@ -65,7 +65,7 @@ export default function TestimonialsSection() {
           </div>
 
           {/* Testimonial 3 */}
-          <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300" data-testid="testimonial-david">
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="testimonial-david">
             <div className="flex items-center mb-4">
               <div className="flex text-accent">
                 {[...Array(5)].map((_, i) => (
@@ -73,7 +73,7 @@ export default function TestimonialsSection() {
                 ))}
               </div>
             </div>
-            <p className="text-muted-foreground mb-4 italic">
+            <p className="text-muted-foreground mb-6 italic leading-relaxed">
               "The competition prep sessions helped me improve my problem-solving speed and accuracy. Great practice for physics contests."
             </p>
             <div className="flex items-center">
@@ -90,12 +90,12 @@ export default function TestimonialsSection() {
           </div>
         </div>
 
-        <div className="mt-16 bg-white rounded-2xl shadow-sm p-12" data-testid="mission-statement">
+        <div className="mt-12 bg-white rounded-xl shadow-sm border border-gray-100 p-10" data-testid="mission-statement">
           <div className="text-center">
             <h3 className="text-2xl font-semibold text-foreground mb-6" data-testid="heading-mission">
               Our Mission
             </h3>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
               We believe that every student can succeed in physics with the right support and approach. 
               As students ourselves, we're passionate about making physics more accessible and enjoyable for our community.
             </p>
