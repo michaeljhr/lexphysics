@@ -51,9 +51,7 @@ export default function Footer() {
         
         <div className="border-t border-gray-700 mt-8 pt-8 text-center" data-testid="footer-bottom">
           <p className="text-gray-300">
-            © 2025 LexPhysics. All rights reserved. | 
-            <a href="#" className="hover:text-white transition-colors duration-200 ml-1">Privacy Policy</a> | 
-            <a href="#" className="hover:text-white transition-colors duration-200 ml-1">Terms of Service</a>
+            © 2025 LexPhysics. All rights reserved.
           </p>
         </div>
       </div>
