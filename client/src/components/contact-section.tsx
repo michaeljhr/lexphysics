@@ -77,55 +77,51 @@ export default function ContactSection() {
           </p>
         </div>
         
-        {/* Contact Information Cards */}
-        <div className="grid md:grid-cols-3 gap-6 mb-16">
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="contact-phone">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
-                <Phone className="h-8 w-8 text-accent" />
+        <div className="grid lg:grid-cols-2 gap-12 items-start">
+          {/* Contact Information */}
+          <div className="space-y-6">
+            <h3 className="text-2xl font-semibold text-foreground mb-8 text-center">Contact Information</h3>
+            
+            <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="contact-phone">
+              <div className="flex items-center space-x-4">
+                <div className="w-16 h-16 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+                  <Phone className="h-8 w-8 text-accent" />
+                </div>
+                <div>
+                  <h4 className="text-lg font-semibold text-foreground mb-1">Phone</h4>
+                  <p className="text-muted-foreground">(555) 123-PHYSICS</p>
+                </div>
               </div>
-              <h4 className="text-lg font-semibold text-foreground mb-2">Phone</h4>
-              <p className="text-muted-foreground text-sm">(555) 123-PHYSICS</p>
+            </div>
+            
+            <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="contact-email">
+              <div className="flex items-center space-x-4">
+                <div className="w-16 h-16 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+                  <Mail className="h-8 w-8 text-accent" />
+                </div>
+                <div>
+                  <h4 className="text-lg font-semibold text-foreground mb-1">Email</h4>
+                  <p className="text-muted-foreground">info@lexphysics.com</p>
+                </div>
+              </div>
             </div>
           </div>
-          
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="contact-email">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
-                <Mail className="h-8 w-8 text-accent" />
-              </div>
-              <h4 className="text-lg font-semibold text-foreground mb-2">Email</h4>
-              <p className="text-muted-foreground text-sm">info@lexphysics.com</p>
-            </div>
-          </div>
-          
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="contact-address">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-gradient-to-br from-accent/10 to-accent/20 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
-                <MapPin className="h-8 w-8 text-accent" />
-              </div>
-              <h4 className="text-lg font-semibold text-foreground mb-2">Location</h4>
-              <p className="text-muted-foreground text-sm">Education City, EC</p>
-            </div>
-          </div>
-        </div>
 
-        {/* Contact Form */}
-        <div className="max-w-2xl mx-auto">
-          <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-testid="contact-form">
-            <h3 className="text-xl font-semibold text-foreground mb-6 text-center">Get In Touch</h3>
-            <Form {...form}>
-              <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-                <div className="grid md:grid-cols-2 gap-4">
+          {/* Contact Form */}
+          <div>
+            <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-testid="contact-form">
+              <h3 className="text-2xl font-semibold text-foreground mb-8 text-center">Get In Touch</h3>
+              <Form {...form}>
+                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                   <FormField
                     control={form.control}
                     name="firstName"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>First Name</FormLabel>
+                        <FormLabel>Your Name</FormLabel>
                         <FormControl>
                           <Input 
-                            placeholder="Enter first name" 
+                            placeholder="Enter your full name" 
                             {...field} 
                             data-testid="input-first-name"
                           />
@@ -134,140 +130,81 @@ export default function ContactSection() {
                       </FormItem>
                     )}
                   />
+                  
                   <FormField
                     control={form.control}
-                    name="lastName"
+                    name="email"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Last Name</FormLabel>
+                        <FormLabel>Email Address</FormLabel>
                         <FormControl>
                           <Input 
-                            placeholder="Enter last name" 
+                            type="email" 
+                            placeholder="your.email@example.com" 
                             {...field} 
-                            data-testid="input-last-name"
+                            data-testid="input-email"
                           />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
                     )}
                   />
-                </div>
-                
-                <FormField
-                  control={form.control}
-                  name="email"
-                  render={({ field }) => (
-                    <FormItem>
-                      <FormLabel>Email</FormLabel>
-                      <FormControl>
-                        <Input 
-                          type="email" 
-                          placeholder="Enter email address" 
-                          {...field} 
-                          data-testid="input-email"
-                        />
-                      </FormControl>
-                      <FormMessage />
-                    </FormItem>
-                  )}
-                />
-                
-                <FormField
-                  control={form.control}
-                  name="phone"
-                  render={({ field }) => (
-                    <FormItem>
-                      <FormLabel>Phone</FormLabel>
-                      <FormControl>
-                        <Input 
-                          type="tel" 
-                          placeholder="Enter phone number" 
-                          {...field} 
-                          data-testid="input-phone"
-                        />
-                      </FormControl>
-                      <FormMessage />
-                    </FormItem>
-                  )}
-                />
-                
-                <FormField
-                  control={form.control}
-                  name="gradeLevel"
-                  render={({ field }) => (
-                    <FormItem>
-                      <FormLabel>Student Grade Level</FormLabel>
-                      <Select onValueChange={field.onChange} defaultValue={field.value}>
+                  
+                  <FormField
+                    control={form.control}
+                    name="gradeLevel"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Grade Level</FormLabel>
+                        <Select onValueChange={field.onChange} defaultValue={field.value}>
+                          <FormControl>
+                            <SelectTrigger data-testid="select-grade-level">
+                              <SelectValue placeholder="Select grade level" />
+                            </SelectTrigger>
+                          </FormControl>
+                          <SelectContent>
+                            <SelectItem value="elementary">Elementary (3-6)</SelectItem>
+                            <SelectItem value="middle">Middle School (7-8)</SelectItem>
+                            <SelectItem value="high">High School (9-12)</SelectItem>
+                            <SelectItem value="ap">AP Physics</SelectItem>
+                            <SelectItem value="competition">Competition Prep</SelectItem>
+                          </SelectContent>
+                        </Select>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  
+                  <FormField
+                    control={form.control}
+                    name="comments"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Message</FormLabel>
                         <FormControl>
-                          <SelectTrigger data-testid="select-grade-level">
-                            <SelectValue placeholder="Select grade level" />
-                          </SelectTrigger>
+                          <Textarea 
+                            rows={4} 
+                            placeholder="Tell us about your physics goals and how we can help..." 
+                            {...field} 
+                            data-testid="textarea-comments"
+                          />
                         </FormControl>
-                        <SelectContent>
-                          <SelectItem value="elementary">Elementary (3-6)</SelectItem>
-                          <SelectItem value="middle">Middle School (7-8)</SelectItem>
-                          <SelectItem value="high">High School (9-12)</SelectItem>
-                          <SelectItem value="ap">AP Physics</SelectItem>
-                          <SelectItem value="competition">Competition Prep</SelectItem>
-                        </SelectContent>
-                      </Select>
-                      <FormMessage />
-                    </FormItem>
-                  )}
-                />
-                
-                <FormField
-                  control={form.control}
-                  name="areasOfInterest"
-                  render={({ field }) => (
-                    <FormItem>
-                      <FormLabel>What interests you most?</FormLabel>
-                      <Select onValueChange={(value) => field.onChange([value])} defaultValue={field.value?.[0] || ""}>
-                        <FormControl>
-                          <SelectTrigger data-testid="select-interest">
-                            <SelectValue placeholder="Choose your main interest" />
-                          </SelectTrigger>
-                        </FormControl>
-                        <SelectContent>
-                          {areasOfInterest.map((area) => (
-                            <SelectItem key={area} value={area}>{area}</SelectItem>
-                          ))}
-                        </SelectContent>
-                      </Select>
-                      <FormMessage />
-                    </FormItem>
-                  )}
-                />
-                
-                <FormField
-                  control={form.control}
-                  name="comments"
-                  render={({ field }) => (
-                    <FormItem>
-                      <FormLabel>Additional Comments</FormLabel>
-                      <FormControl>
-                        <Textarea 
-                          rows={4} 
-                          placeholder="Tell us about your physics learning goals..." 
-                          {...field} 
-                          data-testid="textarea-comments"
-                        />
-                      </FormControl>
-                      <FormMessage />
-                    </FormItem>
-                  )}
-                />
-                
-                <Button 
-                  type="submit" 
-                  className="w-full bg-gradient-to-r from-accent to-yellow-600 text-white hover:from-amber-600 hover:to-yellow-700 hover:scale-105 px-8 py-3 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl"
-                  disabled={contactMutation.isPending}
-                  data-testid="button-submit"
-                >
-                  {contactMutation.isPending ? "Submitting..." : "Send Message"}
-                </Button>
-              </form>
-            </Form>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  
+                  <Button 
+                    type="submit" 
+                    className="w-full bg-gradient-to-r from-accent to-yellow-600 text-white hover:from-amber-600 hover:to-yellow-700 hover:scale-105 px-8 py-3 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl"
+                    disabled={contactMutation.isPending}
+                    data-testid="button-submit"
+                  >
+                    {contactMutation.isPending ? "Submitting..." : "Send Message"}
+                  </Button>
+                </form>
+              </Form>
+            </div>
           </div>
         </div>
       </div>
