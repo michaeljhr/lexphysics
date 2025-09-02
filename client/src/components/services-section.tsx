@@ -17,15 +17,15 @@ export default function ServicesSection() {
         {/* Main Service Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto mb-12">
           {/* Elementary & Middle School Physics - Comprehensive */}
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-blue-200 hover:border-blue-300 transition-all duration-300 group" data-testid="service-elementary-middle">
+          <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg border border-blue-200 hover:border-blue-300 transition-all duration-300 group flex flex-col" data-testid="service-elementary-middle">
             <div className="text-center mb-6">
               <div className="w-16 h-16 bg-gradient-to-br from-blue-400 to-purple-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 group-hover:rotate-6 transition-all duration-300">
                 <Atom className="h-8 w-8 text-white" />
               </div>
-              <h3 className="text-xl font-semibold text-foreground mb-2">Elementary & Middle School Physics</h3>
+              <h3 className="text-xl font-semibold text-foreground mb-2">Elementary & Middle School</h3>
               <p className="text-blue-600 font-medium">Grades 3-8 • Foundation Building</p>
             </div>
-            <ul className="space-y-3 mb-6">
+            <ul className="space-y-3 mb-8 flex-grow">
               <li className="flex items-start text-sm text-muted-foreground">
                 <span className="text-blue-500 mr-3">🔬</span>
                 Basic concepts of motion and forces
@@ -57,7 +57,7 @@ export default function ServicesSection() {
           </div>
 
           {/* High School & AP Physics - Comprehensive */}
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-orange-200 hover:border-orange-300 transition-all duration-300 group" data-testid="service-high-ap">
+          <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg border border-orange-200 hover:border-orange-300 transition-all duration-300 group flex flex-col" data-testid="service-high-ap">
             <div className="text-center mb-6">
               <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-emerald-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
                 <Rocket className="h-8 w-8 text-white" />
@@ -65,7 +65,7 @@ export default function ServicesSection() {
               <h3 className="text-xl font-semibold text-foreground mb-2">High School & AP Physics</h3>
               <p className="text-orange-600 font-medium">Grades 9-12 • Regular & AP Courses</p>
             </div>
-            <ul className="space-y-3 mb-6">
+            <ul className="space-y-3 mb-8 flex-grow">
               <li className="flex items-start text-sm text-muted-foreground">
                 <span className="text-orange-500 mr-3">⚛️</span>
                 Classical mechanics & electromagnetism
