@@ -106,10 +106,6 @@ export default function ServicesSection() {
                 <span className="text-emerald-600 mr-3">🎓</span>
                 College-level problem solving
               </li>
-              <li className="flex items-start text-sm text-muted-foreground">
-                <span className="text-emerald-600 mr-3">📄</span>
-                Laboratory report writing
-              </li>
             </ul>
             <Button className="w-full bg-gradient-to-r from-orange-500 to-emerald-600 text-white hover:from-orange-600 hover:to-emerald-700 hover:scale-105 rounded-xl py-3 font-semibold transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-high-ap">
               Master & Ace Physics! 🎯
