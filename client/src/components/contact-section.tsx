@@ -70,10 +70,10 @@ export default function ContactSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4" data-testid="heading-contact">
-            Get Started Today
+            Join Our Learning Community
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto" data-testid="text-contact-subtitle">
-            Ready to excel in physics? Contact us to schedule a consultation and discover how we can help you achieve your goals.
+            Ready to explore physics together? Reach out to connect with our peer tutors and begin your journey toward deeper understanding.
           </p>
         </div>
         
@@ -110,7 +110,7 @@ export default function ContactSection() {
           {/* Contact Form */}
           <div>
             <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-testid="contact-form">
-              <h3 className="text-2xl font-semibold text-foreground mb-8 text-center">Get In Touch</h3>
+              <h3 className="text-2xl font-semibold text-foreground mb-8 text-center">Connect With Us</h3>
               <Form {...form}>
                 <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                   <FormField
@@ -118,10 +118,10 @@ export default function ContactSection() {
                     name="firstName"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Your Name</FormLabel>
+                        <FormLabel>Student Name</FormLabel>
                         <FormControl>
                           <Input 
-                            placeholder="Enter your full name" 
+                            placeholder="Enter your name" 
                             {...field} 
                             data-testid="input-first-name"
                           />
@@ -155,11 +155,11 @@ export default function ContactSection() {
                     name="gradeLevel"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Grade Level</FormLabel>
+                        <FormLabel>Academic Level</FormLabel>
                         <Select onValueChange={field.onChange} defaultValue={field.value}>
                           <FormControl>
                             <SelectTrigger data-testid="select-grade-level">
-                              <SelectValue placeholder="Select grade level" />
+                              <SelectValue placeholder="Select your current level" />
                             </SelectTrigger>
                           </FormControl>
                           <SelectContent>
@@ -180,11 +180,11 @@ export default function ContactSection() {
                     name="comments"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Message</FormLabel>
+                        <FormLabel>Academic Interests & Goals</FormLabel>
                         <FormControl>
                           <Textarea 
                             rows={4} 
-                            placeholder="Tell us about your physics goals and how we can help..." 
+                            placeholder="Share your physics interests, areas you'd like to explore, or topics you're curious about..." 
                             {...field} 
                             data-testid="textarea-comments"
                           />
@@ -200,7 +200,7 @@ export default function ContactSection() {
                     disabled={contactMutation.isPending}
                     data-testid="button-submit"
                   >
-                    {contactMutation.isPending ? "Submitting..." : "Send Message"}
+                    {contactMutation.isPending ? "Submitting..." : "Start Learning Together"}
                   </Button>
                 </form>
               </Form>
