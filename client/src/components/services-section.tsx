@@ -140,7 +140,7 @@ export default function ServicesSection() {
             
             <div className="text-center">
               <Button className="bg-gradient-to-r from-yellow-400 to-amber-500 text-white hover:from-yellow-500 hover:to-amber-600 hover:scale-105 rounded-xl py-4 px-12 font-bold text-lg transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-competition">
-                Train for Victory! 🏆
+                Compete at the Highest Level! 🏆
               </Button>
             </div>
           </div>
