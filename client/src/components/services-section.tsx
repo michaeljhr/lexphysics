@@ -14,7 +14,8 @@ export default function ServicesSection() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        {/* Main Service Cards */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto mb-8">
           {/* Elementary Physics - Playful Design */}
           <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-blue-200 hover:border-blue-300 transition-all duration-300 group" data-testid="service-elementary">
             <div className="text-center mb-6">
@@ -114,37 +115,62 @@ export default function ServicesSection() {
               Master & Ace Physics! 🎯
             </Button>
           </div>
+        </div>
 
-          {/* Physics Competitions - Elite Training */}
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-yellow-200 hover:border-yellow-300 transition-all duration-300 group md:col-start-1 md:col-end-3 lg:col-start-2 lg:col-end-4" data-testid="service-competition">
-            <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 group-hover:rotate-3 transition-all duration-300">
-                <Trophy className="h-8 w-8 text-white" />
+        {/* Competition Physics - Full Width Bottom Section */}
+        <div className="max-w-4xl mx-auto">
+          <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg border border-yellow-200 hover:border-yellow-300 transition-all duration-300 group" data-testid="service-competition">
+            <div className="text-center mb-8">
+              <div className="w-20 h-20 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-xl flex items-center justify-center mx-auto mb-6 group-hover:scale-105 group-hover:rotate-3 transition-all duration-300">
+                <Trophy className="h-10 w-10 text-white" />
               </div>
-              <h3 className="text-xl font-semibold text-foreground mb-2">Competition Prep</h3>
-              <p className="text-yellow-600 font-medium">Physics Olympiad • F=ma • Elite Level</p>
+              <h3 className="text-2xl font-bold text-foreground mb-3">Physics Competition Preparation</h3>
+              <p className="text-yellow-600 font-medium text-lg">Physics Olympiad • F=ma • USACO • Elite Level Training</p>
             </div>
-            <ul className="space-y-3 mb-6">
-              <li className="flex items-start text-sm text-muted-foreground">
-                <span className="text-yellow-500 mr-3">⭐</span>
-                Advanced problem-solving strategies
-              </li>
-              <li className="flex items-start text-sm text-muted-foreground">
-                <span className="text-yellow-500 mr-3">🎯</span>
-                Competition-specific preparation
-              </li>
-              <li className="flex items-start text-sm text-muted-foreground">
-                <span className="text-yellow-500 mr-3">⏱️</span>
-                Mock competitions and timing
-              </li>
-              <li className="flex items-start text-sm text-muted-foreground">
-                <span className="text-yellow-500 mr-3">🧠</span>
-                Olympiad-level concepts
-              </li>
-            </ul>
-            <Button className="w-full bg-gradient-to-r from-yellow-400 to-amber-500 text-white hover:from-yellow-500 hover:to-amber-600 hover:scale-105 rounded-xl py-3 font-semibold transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-competition">
-              Train for Victory! 🏆
-            </Button>
+            
+            <div className="grid md:grid-cols-2 gap-8 mb-8">
+              <div>
+                <h4 className="text-lg font-semibold text-foreground mb-4">Competition Focus Areas</h4>
+                <ul className="space-y-3">
+                  <li className="flex items-start text-sm text-muted-foreground">
+                    <span className="text-yellow-500 mr-3">⭐</span>
+                    Advanced problem-solving strategies
+                  </li>
+                  <li className="flex items-start text-sm text-muted-foreground">
+                    <span className="text-yellow-500 mr-3">🎯</span>
+                    Competition-specific preparation
+                  </li>
+                  <li className="flex items-start text-sm text-muted-foreground">
+                    <span className="text-yellow-500 mr-3">🧠</span>
+                    Olympiad-level concepts
+                  </li>
+                </ul>
+              </div>
+              
+              <div>
+                <h4 className="text-lg font-semibold text-foreground mb-4">Training Methods</h4>
+                <ul className="space-y-3">
+                  <li className="flex items-start text-sm text-muted-foreground">
+                    <span className="text-yellow-500 mr-3">⏱️</span>
+                    Mock competitions and timing
+                  </li>
+                  <li className="flex items-start text-sm text-muted-foreground">
+                    <span className="text-yellow-500 mr-3">📚</span>
+                    Past competition analysis
+                  </li>
+                  <li className="flex items-start text-sm text-muted-foreground">
+                    <span className="text-yellow-500 mr-3">🏅</span>
+                    Personalized coaching sessions
+                  </li>
+                </ul>
+              </div>
+            </div>
+            
+            <div className="text-center">
+              <Button className="bg-gradient-to-r from-yellow-400 to-amber-500 text-white hover:from-yellow-500 hover:to-amber-600 hover:scale-105 rounded-xl py-4 px-12 font-bold text-lg transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-competition">
+                Train for Victory! 🏆
+              </Button>
+            </div>
           </div>
         </div>
       </div>
