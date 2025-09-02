@@ -14,7 +14,7 @@ export default function ServicesSection() {
           </p>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
           {/* Elementary Physics - Playful Design */}
           <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-blue-200 hover:border-blue-300 transition-all duration-300 group" data-testid="service-elementary">
             <div className="text-center mb-6">
@@ -116,7 +116,7 @@ export default function ServicesSection() {
           </div>
 
           {/* Physics Competitions - Elite Training */}
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-yellow-200 hover:border-yellow-300 transition-all duration-300 group md:col-span-2 lg:col-span-1" data-testid="service-competition">
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-yellow-200 hover:border-yellow-300 transition-all duration-300 group md:col-start-1 md:col-end-3 lg:col-start-2 lg:col-end-4" data-testid="service-competition">
             <div className="text-center mb-6">
               <div className="w-16 h-16 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 group-hover:rotate-3 transition-all duration-300">
                 <Trophy className="h-8 w-8 text-white" />
