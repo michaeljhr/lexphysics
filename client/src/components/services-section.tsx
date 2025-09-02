@@ -79,55 +79,27 @@ export default function ServicesSection() {
             </Button>
           </div>
 
-          {/* High School Physics - Bold Design */}
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-orange-200 hover:border-orange-300 transition-all duration-300 group" data-testid="service-high">
+          {/* High School & AP Physics - Comprehensive */}
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-orange-200 hover:border-orange-300 transition-all duration-300 group" data-testid="service-high-ap">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
+              <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-emerald-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
                 <Rocket className="h-8 w-8 text-white" />
               </div>
-              <h3 className="text-xl font-semibold text-foreground mb-2">High School Physics</h3>
-              <p className="text-orange-600 font-medium">Grades 9-12 • Advanced Topics</p>
+              <h3 className="text-xl font-semibold text-foreground mb-2">High School & AP Physics</h3>
+              <p className="text-orange-600 font-medium">Grades 9-12 • Regular & AP Courses</p>
             </div>
             <ul className="space-y-3 mb-6">
               <li className="flex items-start text-sm text-muted-foreground">
                 <span className="text-orange-500 mr-3">⚛️</span>
-                Classical mechanics
-              </li>
-              <li className="flex items-start text-sm text-muted-foreground">
-                <span className="text-orange-500 mr-3">⚡</span>
-                Electromagnetism
+                Classical mechanics & electromagnetism
               </li>
               <li className="flex items-start text-sm text-muted-foreground">
                 <span className="text-orange-500 mr-3">🌊</span>
-                Thermodynamics and waves
+                Thermodynamics, waves & modern physics
               </li>
-              <li className="flex items-start text-sm text-muted-foreground">
-                <span className="text-orange-500 mr-3">🔬</span>
-                Modern physics concepts
-              </li>
-            </ul>
-            <Button className="w-full bg-gradient-to-r from-orange-500 to-red-500 text-white hover:from-orange-600 hover:to-red-600 hover:scale-105 rounded-xl py-3 font-semibold transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-high">
-              Master Physics 🎯
-            </Button>
-          </div>
-
-          {/* AP Physics - Academic Excellence */}
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-emerald-200 hover:border-emerald-300 transition-all duration-300 group md:col-span-2 lg:col-span-1" data-testid="service-ap">
-            <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-br from-emerald-600 to-teal-600 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
-                <Medal className="h-8 w-8 text-white" />
-              </div>
-              <h3 className="text-xl font-semibold text-foreground mb-2">AP Physics</h3>
-              <p className="text-emerald-600 font-medium">AP Physics 1, 2, C • College Credit</p>
-            </div>
-            <ul className="space-y-3 mb-6">
               <li className="flex items-start text-sm text-muted-foreground">
                 <span className="text-emerald-600 mr-3">📝</span>
-                Comprehensive exam preparation
-              </li>
-              <li className="flex items-start text-sm text-muted-foreground">
-                <span className="text-emerald-600 mr-3">📊</span>
-                Practice tests and FRQ sessions
+                AP exam preparation & practice tests
               </li>
               <li className="flex items-start text-sm text-muted-foreground">
                 <span className="text-emerald-600 mr-3">🎓</span>
@@ -138,8 +110,8 @@ export default function ServicesSection() {
                 Laboratory report writing
               </li>
             </ul>
-            <Button className="w-full bg-gradient-to-r from-emerald-600 to-teal-600 text-white hover:from-emerald-700 hover:to-teal-700 hover:scale-105 rounded-xl py-3 font-semibold transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-ap">
-              Ace the AP Exam! 🎯
+            <Button className="w-full bg-gradient-to-r from-orange-500 to-emerald-600 text-white hover:from-orange-600 hover:to-emerald-700 hover:scale-105 rounded-xl py-3 font-semibold transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-high-ap">
+              Master & Ace Physics! 🎯
             </Button>
           </div>
 
