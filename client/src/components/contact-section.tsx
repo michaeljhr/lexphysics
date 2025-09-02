@@ -70,10 +70,10 @@ export default function ContactSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4" data-testid="heading-contact">
-            Join Our Learning Community
+            Get Physics Help
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto" data-testid="text-contact-subtitle">
-            Ready to explore physics together? Reach out to connect with our peer tutors and begin your journey toward deeper understanding.
+            Connect with our peer tutors and start learning physics together.
           </p>
         </div>
         
@@ -110,37 +110,64 @@ export default function ContactSection() {
           {/* Contact Form */}
           <div>
             <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-testid="contact-form">
-              <h3 className="text-2xl font-semibold text-foreground mb-8 text-center">Connect With Us</h3>
+              <h3 className="text-2xl font-semibold text-foreground mb-6 text-center">Quick Contact</h3>
               <Form {...form}>
-                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-                  <FormField
-                    control={form.control}
-                    name="firstName"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel>Student Name</FormLabel>
-                        <FormControl>
-                          <Input 
-                            placeholder="Enter your name" 
-                            {...field} 
-                            data-testid="input-first-name"
-                          />
-                        </FormControl>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
+                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
+                  <div className="grid md:grid-cols-2 gap-4">
+                    <FormField
+                      control={form.control}
+                      name="firstName"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>Name</FormLabel>
+                          <FormControl>
+                            <Input 
+                              placeholder="Your name" 
+                              {...field} 
+                              data-testid="input-first-name"
+                            />
+                          </FormControl>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                    
+                    <FormField
+                      control={form.control}
+                      name="gradeLevel"
+                      render={({ field }) => (
+                        <FormItem>
+                          <FormLabel>Level</FormLabel>
+                          <Select onValueChange={field.onChange} defaultValue={field.value}>
+                            <FormControl>
+                              <SelectTrigger data-testid="select-grade-level">
+                                <SelectValue placeholder="Grade level" />
+                              </SelectTrigger>
+                            </FormControl>
+                            <SelectContent>
+                              <SelectItem value="elementary">Elementary</SelectItem>
+                              <SelectItem value="middle">Middle School</SelectItem>
+                              <SelectItem value="high">High School</SelectItem>
+                              <SelectItem value="ap">AP Physics</SelectItem>
+                              <SelectItem value="competition">Competition</SelectItem>
+                            </SelectContent>
+                          </Select>
+                          <FormMessage />
+                        </FormItem>
+                      )}
+                    />
+                  </div>
                   
                   <FormField
                     control={form.control}
                     name="email"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Email Address</FormLabel>
+                        <FormLabel>Email</FormLabel>
                         <FormControl>
                           <Input 
                             type="email" 
-                            placeholder="your.email@example.com" 
+                            placeholder="your@email.com" 
                             {...field} 
                             data-testid="input-email"
                           />
@@ -152,39 +179,14 @@ export default function ContactSection() {
                   
                   <FormField
                     control={form.control}
-                    name="gradeLevel"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel>Academic Level</FormLabel>
-                        <Select onValueChange={field.onChange} defaultValue={field.value}>
-                          <FormControl>
-                            <SelectTrigger data-testid="select-grade-level">
-                              <SelectValue placeholder="Select your current level" />
-                            </SelectTrigger>
-                          </FormControl>
-                          <SelectContent>
-                            <SelectItem value="elementary">Elementary (3-6)</SelectItem>
-                            <SelectItem value="middle">Middle School (7-8)</SelectItem>
-                            <SelectItem value="high">High School (9-12)</SelectItem>
-                            <SelectItem value="ap">AP Physics</SelectItem>
-                            <SelectItem value="competition">Competition Prep</SelectItem>
-                          </SelectContent>
-                        </Select>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
-                  
-                  <FormField
-                    control={form.control}
                     name="comments"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Academic Interests & Goals</FormLabel>
+                        <FormLabel>What do you need help with?</FormLabel>
                         <FormControl>
                           <Textarea 
-                            rows={4} 
-                            placeholder="Share your physics interests, areas you'd like to explore, or topics you're curious about..." 
+                            rows={3} 
+                            placeholder="Tell us what physics topics you'd like help with..." 
                             {...field} 
                             data-testid="textarea-comments"
                           />
@@ -200,7 +202,7 @@ export default function ContactSection() {
                     disabled={contactMutation.isPending}
                     data-testid="button-submit"
                   >
-                    {contactMutation.isPending ? "Submitting..." : "Start Learning Together"}
+                    {contactMutation.isPending ? "Sending..." : "Get Help"}
                   </Button>
                 </form>
               </Form>
