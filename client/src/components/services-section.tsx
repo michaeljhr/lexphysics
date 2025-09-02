@@ -16,14 +16,14 @@ export default function ServicesSection() {
         
         {/* Main Service Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto mb-8">
-          {/* Elementary Physics - Playful Design */}
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-blue-200 hover:border-blue-300 transition-all duration-300 group" data-testid="service-elementary">
+          {/* Elementary & Middle School Physics - Comprehensive */}
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-blue-200 hover:border-blue-300 transition-all duration-300 group" data-testid="service-elementary-middle">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 group-hover:rotate-6 transition-all duration-300">
+              <div className="w-16 h-16 bg-gradient-to-br from-blue-400 to-purple-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 group-hover:rotate-6 transition-all duration-300">
                 <Atom className="h-8 w-8 text-white" />
               </div>
-              <h3 className="text-xl font-semibold text-foreground mb-2">Elementary Physics</h3>
-              <p className="text-blue-600 font-medium">Grades 3-6 • Fun & Interactive</p>
+              <h3 className="text-xl font-semibold text-foreground mb-2">Elementary & Middle School Physics</h3>
+              <p className="text-blue-600 font-medium">Grades 3-8 • Foundation Building</p>
             </div>
             <ul className="space-y-3 mb-6">
               <li className="flex items-start text-sm text-muted-foreground">
@@ -34,30 +34,6 @@ export default function ServicesSection() {
                 <span className="text-blue-500 mr-3">⚙️</span>
                 Simple machines and energy
               </li>
-              <li className="flex items-start text-sm text-muted-foreground">
-                <span className="text-blue-500 mr-3">🎭</span>
-                Fun experiments and demonstrations
-              </li>
-              <li className="flex items-start text-sm text-muted-foreground">
-                <span className="text-blue-500 mr-3">✨</span>
-                Building scientific curiosity
-              </li>
-            </ul>
-            <Button className="w-full bg-gradient-to-r from-blue-500 to-cyan-600 text-white hover:from-blue-600 hover:to-cyan-700 hover:scale-105 rounded-xl py-3 font-semibold transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-elementary">
-              Start Exploring! 🚀
-            </Button>
-          </div>
-
-          {/* Middle School Physics - Modern Design */}
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-purple-200 hover:border-purple-300 transition-all duration-300 group" data-testid="service-middle">
-            <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
-                <FlaskConical className="h-8 w-8 text-white" />
-              </div>
-              <h3 className="text-xl font-semibold text-foreground mb-2">Middle School Physics</h3>
-              <p className="text-purple-600 font-medium">Grades 7-8 • Building Foundation</p>
-            </div>
-            <ul className="space-y-3 mb-6">
               <li className="flex items-start text-sm text-muted-foreground">
                 <span className="text-purple-500 mr-3">⚡</span>
                 Kinematics and dynamics
@@ -71,12 +47,12 @@ export default function ServicesSection() {
                 Electricity and magnetism basics
               </li>
               <li className="flex items-start text-sm text-muted-foreground">
-                <span className="text-purple-500 mr-3">🔬</span>
-                Laboratory skills development
+                <span className="text-blue-500 mr-3">🎭</span>
+                Fun experiments and demonstrations
               </li>
             </ul>
-            <Button className="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white hover:from-purple-600 hover:to-pink-600 hover:scale-105 rounded-xl py-3 font-semibold transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-middle">
-              Discover Physics 🔍
+            <Button className="w-full bg-gradient-to-r from-blue-500 to-purple-500 text-white hover:from-blue-600 hover:to-purple-600 hover:scale-105 rounded-xl py-3 font-semibold transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-elementary-middle">
+              Start Learning Physics! 🚀
             </Button>
           </div>
 
