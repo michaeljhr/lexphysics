@@ -17,9 +17,9 @@ export default function ServicesSection() {
         {/* Main Service Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto mb-12">
           {/* Elementary & Middle School Physics - Comprehensive */}
-          <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg border border-blue-200 hover:border-blue-300 transition-all duration-300 group flex flex-col" data-testid="service-elementary-middle">
+          <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg border border-blue-200 hover:border-blue-300 transition-all duration-200 group flex flex-col" data-testid="service-elementary-middle">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-br from-blue-400 to-purple-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 group-hover:rotate-6 transition-all duration-300">
+              <div className="w-16 h-16 bg-gradient-to-br from-blue-400 to-purple-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-[1.03] group-hover:rotate-2 transition-all duration-200">
                 <Atom className="h-8 w-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold text-foreground mb-2">Elementary & Middle School</h3>
@@ -51,15 +51,15 @@ export default function ServicesSection() {
                 Fun experiments and demonstrations
               </li>
             </ul>
-            <Button className="w-full bg-gradient-to-r from-blue-500 to-purple-500 text-white hover:from-blue-600 hover:to-purple-600 hover:scale-105 rounded-xl py-3 font-semibold transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-elementary-middle">
+            <Button className="w-full bg-gradient-to-r from-blue-500 to-purple-500 text-white hover:from-blue-600 hover:to-purple-600 hover:scale-[1.02] rounded-xl py-3 font-semibold transition-all duration-200 shadow-lg hover:shadow-xl" data-testid="button-elementary-middle">
               Start Learning Physics! 🚀
             </Button>
           </div>
 
           {/* High School & AP Physics - Comprehensive */}
-          <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg border border-orange-200 hover:border-orange-300 transition-all duration-300 group flex flex-col" data-testid="service-high-ap">
+          <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg border border-orange-200 hover:border-orange-300 transition-all duration-200 group flex flex-col" data-testid="service-high-ap">
             <div className="text-center mb-6">
-              <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-emerald-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-105 transition-transform duration-300">
+              <div className="w-16 h-16 bg-gradient-to-br from-orange-500 to-emerald-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-[1.03] group-hover:rotate-1 transition-all duration-200">
                 <Rocket className="h-8 w-8 text-white" />
               </div>
               <h3 className="text-xl font-semibold text-foreground mb-2">High School & AP Physics</h3>
@@ -83,7 +83,7 @@ export default function ServicesSection() {
                 College-level problem solving
               </li>
             </ul>
-            <Button className="w-full bg-gradient-to-r from-orange-500 to-emerald-600 text-white hover:from-orange-600 hover:to-emerald-700 hover:scale-105 rounded-xl py-3 font-semibold transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-high-ap">
+            <Button className="w-full bg-gradient-to-r from-orange-500 to-emerald-600 text-white hover:from-orange-600 hover:to-emerald-700 hover:scale-[1.02] rounded-xl py-3 font-semibold transition-all duration-200 shadow-lg hover:shadow-xl" data-testid="button-high-ap">
               Master & Ace Physics! 🎯
             </Button>
           </div>
@@ -91,9 +91,9 @@ export default function ServicesSection() {
 
         {/* Competition Physics - Full Width Bottom Section */}
         <div className="max-w-4xl mx-auto">
-          <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg border border-yellow-200 hover:border-yellow-300 transition-all duration-300 group" data-testid="service-competition">
+          <div className="bg-white p-8 rounded-xl shadow-sm hover:shadow-lg border border-yellow-200 hover:border-yellow-300 transition-all duration-200 group" data-testid="service-competition">
             <div className="text-center mb-8">
-              <div className="w-20 h-20 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-xl flex items-center justify-center mx-auto mb-6 group-hover:scale-105 group-hover:rotate-3 transition-all duration-300">
+              <div className="w-20 h-20 bg-gradient-to-br from-yellow-400 to-amber-500 rounded-xl flex items-center justify-center mx-auto mb-6 group-hover:scale-[1.03] group-hover:rotate-1 transition-all duration-200">
                 <Trophy className="h-10 w-10 text-white" />
               </div>
               <h3 className="text-2xl font-bold text-foreground mb-3">Physics Competition Preparation</h3>
@@ -139,8 +139,8 @@ export default function ServicesSection() {
             </div>
             
             <div className="text-center">
-              <Button className="bg-gradient-to-r from-yellow-400 to-amber-500 text-white hover:from-yellow-500 hover:to-amber-600 hover:scale-105 rounded-xl py-4 px-12 font-bold text-lg transition-all duration-300 shadow-lg hover:shadow-xl" data-testid="button-competition">
-                Compete at the Highest Level! 🏆
+              <Button className="bg-gradient-to-r from-yellow-400 to-amber-500 text-white hover:from-yellow-500 hover:to-amber-600 hover:scale-[1.02] rounded-xl py-4 px-12 font-bold text-lg transition-all duration-200 shadow-lg hover:shadow-xl" data-testid="button-competition">
+                Prepare for Competition 🏆
               </Button>
             </div>
           </div>
