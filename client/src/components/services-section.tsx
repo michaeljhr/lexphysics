@@ -15,7 +15,7 @@ export default function ServicesSection() {
         </div>
         
         {/* Main Service Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto mb-12">
           {/* Elementary & Middle School Physics - Comprehensive */}
           <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-blue-200 hover:border-blue-300 transition-all duration-300 group" data-testid="service-elementary-middle">
             <div className="text-center mb-6">
