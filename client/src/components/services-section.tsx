@@ -121,7 +121,7 @@ export default function ServicesSection() {
                 <Trophy className="h-10 w-10 text-white" />
               </div>
               <h3 className="text-2xl font-bold text-foreground mb-3">Physics Competition Preparation</h3>
-              <p className="text-yellow-600 font-medium text-lg">Physics Olympiad • F=ma • USACO • Elite Level Training</p>
+              <p className="text-yellow-600 font-medium text-lg">Physics Olympiad • F=ma • OPhO • Physics Bowl</p>
             </div>
             
             <div className="grid md:grid-cols-2 gap-8 mb-8">
