@@ -1,4 +1,4 @@
-import { Star } from "lucide-react";
+import { Award, Trophy, Users, TrendingUp } from "lucide-react";
 
 export default function TestimonialsSection() {
   return (
@@ -6,98 +6,98 @@ export default function TestimonialsSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4" data-testid="heading-testimonials">
-            What Students Say
+            Why Choose LexPhysics
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto" data-testid="text-testimonials-subtitle">
-            Feedback from students who've worked with our team
+            Our track record speaks for itself
           </p>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {/* Testimonial 1 */}
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="testimonial-alex">
-            <div className="flex items-center mb-4">
-              <div className="flex text-accent">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-current" />
-                ))}
-              </div>
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+          {/* Academic Excellence */}
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-blue-200 transition-all duration-200 group text-center" data-testid="stat-academic">
+            <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-[1.03] transition-all duration-200">
+              <Award className="h-8 w-8 text-white" />
             </div>
-            <p className="text-muted-foreground mb-6 italic leading-relaxed">
-              "The tutors at LexPhysics really understand what it's like to be a student. They explained concepts in a way that finally made sense to me."
-            </p>
-            <div className="flex items-center">
-              <img 
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=80" 
-                alt="Alex Chen - Student" 
-                className="w-12 h-12 rounded-full mr-3 object-cover"
-              />
-              <div>
-                <div className="font-semibold text-foreground">Alex C.</div>
-                <div className="text-sm text-muted-foreground">Junior, Local High School</div>
-              </div>
-            </div>
+            <div className="text-2xl font-bold text-foreground mb-2">4.8+</div>
+            <div className="text-sm text-muted-foreground">Average AP Physics Score of Our Tutors</div>
           </div>
 
-          {/* Testimonial 2 */}
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="testimonial-maria">
-            <div className="flex items-center mb-4">
-              <div className="flex text-accent">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-current" />
-                ))}
-              </div>
+          {/* Competition Success */}
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-yellow-200 transition-all duration-200 group text-center" data-testid="stat-competition">
+            <div className="w-16 h-16 bg-gradient-to-br from-yellow-500 to-amber-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-[1.03] transition-all duration-200">
+              <Trophy className="h-8 w-8 text-white" />
             </div>
-            <p className="text-muted-foreground mb-6 italic leading-relaxed">
-              "Working with LexPhysics helped me feel more confident in physics class. The peer-to-peer approach made learning less intimidating."
-            </p>
-            <div className="flex items-center">
-              <img 
-                src="https://images.unsplash.com/photo-1494790108755-2616b669ad11?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=80" 
-                alt="Maria Rodriguez - Parent" 
-                className="w-12 h-12 rounded-full mr-3 object-cover"
-              />
-              <div>
-                <div className="font-semibold text-foreground">Sarah M.</div>
-                <div className="text-sm text-muted-foreground">Sophomore, Local High School</div>
-              </div>
-            </div>
+            <div className="text-2xl font-bold text-foreground mb-2">12+</div>
+            <div className="text-sm text-muted-foreground">Physics Competition Awards Among Our Team</div>
           </div>
 
-          {/* Testimonial 3 */}
-          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-accent/20 transition-all duration-300 group" data-testid="testimonial-david">
-            <div className="flex items-center mb-4">
-              <div className="flex text-accent">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-current" />
-                ))}
-              </div>
+          {/* Students Helped */}
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-green-200 transition-all duration-200 group text-center" data-testid="stat-students">
+            <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-[1.03] transition-all duration-200">
+              <Users className="h-8 w-8 text-white" />
             </div>
-            <p className="text-muted-foreground mb-6 italic leading-relaxed">
-              "The competition prep sessions helped me improve my problem-solving speed and accuracy. Great practice for physics contests."
-            </p>
-            <div className="flex items-center">
-              <img 
-                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=80" 
-                alt="David Kim - Competition Student" 
-                className="w-12 h-12 rounded-full mr-3 object-cover"
-              />
-              <div>
-                <div className="font-semibold text-foreground">David L.</div>
-                <div className="text-sm text-muted-foreground">Senior, Local High School</div>
-              </div>
+            <div className="text-2xl font-bold text-foreground mb-2">200+</div>
+            <div className="text-sm text-muted-foreground">Students Successfully Tutored</div>
+          </div>
+
+          {/* Grade Improvement */}
+          <div className="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg border border-gray-100 hover:border-purple-200 transition-all duration-200 group text-center" data-testid="stat-improvement">
+            <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-indigo-500 rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-[1.03] transition-all duration-200">
+              <TrendingUp className="h-8 w-8 text-white" />
             </div>
+            <div className="text-2xl font-bold text-foreground mb-2">1.2+</div>
+            <div className="text-sm text-muted-foreground">Average Grade Point Improvement</div>
+          </div>
+        </div>
+
+        {/* Qualifications Grid */}
+        <div className="grid md:grid-cols-2 gap-6">
+          <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-testid="qualifications-academic">
+            <h3 className="text-xl font-semibold text-foreground mb-4">Academic Excellence</h3>
+            <ul className="space-y-3 text-muted-foreground">
+              <li className="flex items-start">
+                <span className="text-blue-500 mr-3">🎓</span>
+                All tutors scored 5 on AP Physics exams
+              </li>
+              <li className="flex items-start">
+                <span className="text-blue-500 mr-3">📚</span>
+                Currently enrolled in top-tier physics programs
+              </li>
+              <li className="flex items-start">
+                <span className="text-blue-500 mr-3">⭐</span>
+                Maintained 4.0+ GPA in physics courses
+              </li>
+            </ul>
+          </div>
+
+          <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-testid="qualifications-experience">
+            <h3 className="text-xl font-semibold text-foreground mb-4">Competition & Experience</h3>
+            <ul className="space-y-3 text-muted-foreground">
+              <li className="flex items-start">
+                <span className="text-yellow-500 mr-3">🏆</span>
+                Physics Olympiad and F=ma competition winners
+              </li>
+              <li className="flex items-start">
+                <span className="text-yellow-500 mr-3">⏱️</span>
+                3+ years of tutoring experience
+              </li>
+              <li className="flex items-start">
+                <span className="text-yellow-500 mr-3">🎯</span>
+                Specialized training in student-centered teaching
+              </li>
+            </ul>
           </div>
         </div>
 
         <div className="mt-12 bg-white rounded-xl shadow-sm border border-gray-100 p-10" data-testid="mission-statement">
           <div className="text-center">
             <h3 className="text-2xl font-semibold text-foreground mb-6" data-testid="heading-mission">
-              Our Mission
+              Proven Results
             </h3>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              We believe that every student can succeed in physics with the right support and approach. 
-              As students ourselves, we're passionate about making physics more accessible and enjoyable for our community.
+              Our peer-to-peer approach combines academic excellence with relatable teaching. 
+              As recent students ourselves, we understand the challenges and know what works.
             </p>
           </div>
         </div>
