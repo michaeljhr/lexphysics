@@ -44,13 +44,6 @@ export default function Navigation() {
               >
                 Tutoring
               </Link>
-              <Link 
-                href="/team"
-                className="text-muted-foreground hover:text-accent transition-colors duration-200 px-3 py-2 text-sm font-medium"
-                data-testid="link-team"
-              >
-                Team
-              </Link>
               <Link href="/contact">
                 <Button 
                   className="bg-accent text-accent-foreground hover:bg-accent/90 transition-colors duration-200 rounded-full px-6 py-2"
@@ -94,14 +87,6 @@ export default function Navigation() {
                 data-testid="link-mobile-services"
               >
                 Tutoring
-              </Link>
-              <Link 
-                href="/team"
-                onClick={closeMobileMenu}
-                className="block text-muted-foreground hover:text-accent px-3 py-2 text-base font-medium w-full text-left"
-                data-testid="link-mobile-team"
-              >
-                Team
               </Link>
               <Link href="/contact" onClick={closeMobileMenu}>
                 <Button 
