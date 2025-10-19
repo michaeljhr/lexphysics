@@ -177,32 +177,13 @@ export default function ContactSection() {
                     )}
                   />
                   
-                  <FormField
-                    control={form.control}
-                    name="comments"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel>Learning Goals</FormLabel>
-                        <FormControl>
-                          <Textarea 
-                            rows={3} 
-                            placeholder="Share your physics learning goals and interests..." 
-                            {...field} 
-                            data-testid="textarea-comments"
-                          />
-                        </FormControl>
-                        <FormMessage />
-                      </FormItem>
-                    )}
-                  />
-                  
                   <Button 
                     type="submit" 
                     className="w-full bg-gradient-to-r from-accent to-yellow-600 text-white hover:from-amber-600 hover:to-yellow-700 hover:scale-[1.02] px-8 py-3 rounded-xl font-semibold transition-all duration-200 shadow-lg hover:shadow-xl"
                     disabled={contactMutation.isPending}
                     data-testid="button-submit"
                   >
-                    {contactMutation.isPending ? "Sending..." : "Connect Now"}
+                    {contactMutation.isPending ? "Sending..." : "Get Started"}
                   </Button>
                 </form>
               </Form>
