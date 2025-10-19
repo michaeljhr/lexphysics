@@ -110,7 +110,7 @@ export default function ContactSection() {
           {/* Contact Form */}
           <div>
             <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-testid="contact-form">
-              <h3 className="text-2xl font-semibold text-foreground mb-6 text-center">Quick Contact</h3>
+              <h3 className="text-2xl font-semibold text-foreground mb-6 text-center">Start Your Learning Journey</h3>
               <Form {...form}>
                 <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
                   <div className="grid md:grid-cols-2 gap-4">
@@ -182,11 +182,11 @@ export default function ContactSection() {
                     name="comments"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>What do you need help with?</FormLabel>
+                        <FormLabel>Learning Goals</FormLabel>
                         <FormControl>
                           <Textarea 
                             rows={3} 
-                            placeholder="Tell us what physics topics you'd like help with..." 
+                            placeholder="Share your physics learning goals and interests..." 
                             {...field} 
                             data-testid="textarea-comments"
                           />
@@ -198,7 +198,7 @@ export default function ContactSection() {
                   
                   <Button 
                     type="submit" 
-                    className="w-full bg-gradient-to-r from-accent to-yellow-600 text-white hover:from-amber-600 hover:to-yellow-700 hover:scale-105 px-8 py-3 rounded-xl font-semibold transition-all duration-300 shadow-lg hover:shadow-xl"
+                    className="w-full bg-gradient-to-r from-accent to-yellow-600 text-white hover:from-amber-600 hover:to-yellow-700 hover:scale-[1.02] px-8 py-3 rounded-xl font-semibold transition-all duration-200 shadow-lg hover:shadow-xl"
                     disabled={contactMutation.isPending}
                     data-testid="button-submit"
                   >
