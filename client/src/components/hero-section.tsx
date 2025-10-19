@@ -16,8 +16,8 @@ export default function HeroSection() {
             <div className="space-y-12">
               <div className="space-y-8">
                 <h1 className="text-4xl md:text-6xl font-bold leading-tight text-gray-900" data-testid="heading-hero">
-                  Excellence in{" "}
-                  <span className="bg-gradient-to-r from-accent to-yellow-600 bg-clip-text text-transparent">Physics</span>
+                  Master{" "}
+                  <span className="bg-gradient-to-r from-accent to-yellow-600 bg-clip-text text-transparent">Physics Together</span>
                 </h1>
                 <p className="text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto font-medium" data-testid="text-hero-description">
                   We aim to provide students of any background with a place to explore physics beyond the classroom, whether through exploring real life applications or solving Olympiad level problems.
