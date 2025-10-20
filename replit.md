@@ -24,11 +24,12 @@ Preferred communication style: Simple, everyday language.
 - **Development Setup**: Custom Vite integration for hot module replacement in development
 
 ## Data Storage Solutions
-- **Primary Database**: PostgreSQL with Neon serverless configuration
+- **Primary Database**: PostgreSQL with Neon serverless configuration (using HTTP driver)
 - **ORM**: Drizzle ORM with TypeScript schema definitions
 - **Migration System**: Drizzle Kit for database schema migrations
-- **Development Storage**: In-memory storage implementation for rapid prototyping
+- **Active Storage**: Contact form submissions persisted to PostgreSQL database
 - **Schema Design**: Separate tables for users and contact inquiries with UUID primary keys
+- **Database Driver**: Neon HTTP driver (not WebSocket-based) for reliability in Replit environment
 
 ## Authentication and Authorization
 - **Current State**: Basic user schema defined but not implemented in UI
@@ -44,8 +45,10 @@ Preferred communication style: Simple, everyday language.
 
 ## API Structure
 - **Contact Inquiries**: 
-  - POST `/api/contact` - Create new inquiry with validation
+  - POST `/api/contact` - Create new inquiry with validation (3 required fields: firstName, email, gradeLevel)
   - GET `/api/contact` - Retrieve all inquiries (admin endpoint)
+- **Admin Dashboard**: 
+  - Route: `/admin` - View all contact form submissions in table format (no authentication)
 - **Error Handling**: Centralized error middleware with status code mapping
 - **Request Logging**: Custom middleware for API request/response logging
 - **Data Validation**: Zod schemas shared between client and server
