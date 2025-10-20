@@ -12,11 +12,11 @@ export const users = pgTable("users", {
 export const contactInquiries = pgTable("contact_inquiries", {
   id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),
   firstName: text("first_name").notNull(),
-  lastName: text("last_name").notNull(),
+  lastName: text("last_name"),
   email: text("email").notNull(),
-  phone: text("phone").notNull(),
+  phone: text("phone"),
   gradeLevel: text("grade_level").notNull(),
-  areasOfInterest: text("areas_of_interest").array().notNull(),
+  areasOfInterest: text("areas_of_interest").array(),
   comments: text("comments"),
   createdAt: timestamp("created_at").defaultNow().notNull(),
 });
@@ -31,11 +31,11 @@ export const insertContactInquirySchema = createInsertSchema(contactInquiries).o
   createdAt: true,
 }).extend({
   firstName: z.string().min(1, "First name is required"),
-  lastName: z.string().min(1, "Last name is required"),
+  lastName: z.string().optional(),
   email: z.string().email("Valid email is required"),
-  phone: z.string().min(1, "Phone number is required"),
+  phone: z.string().optional(),
   gradeLevel: z.string().min(1, "Grade level is required"),
-  areasOfInterest: z.array(z.string()).min(1, "Please select at least one area of interest"),
+  areasOfInterest: z.array(z.string()).optional(),
   comments: z.string().optional(),
 });
 

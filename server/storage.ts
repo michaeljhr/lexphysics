@@ -1,5 +1,7 @@
-import { type User, type InsertUser, type ContactInquiry, type InsertContactInquiry } from "@shared/schema";
+import { type User, type InsertUser, type ContactInquiry, type InsertContactInquiry, users, contactInquiries } from "@shared/schema";
 import { randomUUID } from "crypto";
+import { db } from "./db";
+import { desc } from "drizzle-orm";
 
 export interface IStorage {
   getUser(id: string): Promise<User | undefined>;
@@ -39,6 +41,9 @@ export class MemStorage implements IStorage {
     const id = randomUUID();
     const inquiry: ContactInquiry = {
       ...insertInquiry,
+      lastName: insertInquiry.lastName ?? null,
+      phone: insertInquiry.phone ?? null,
+      areasOfInterest: insertInquiry.areasOfInterest ?? null,
       comments: insertInquiry.comments ?? null,
       id,
       createdAt: new Date(),
@@ -54,4 +59,45 @@ export class MemStorage implements IStorage {
   }
 }
 
-export const storage = new MemStorage();
+export class DbStorage implements IStorage {
+  async getUser(id: string): Promise<User | undefined> {
+    const result = await db.query.users.findFirst({
+      where: (users, { eq }) => eq(users.id, id),
+    });
+    return result;
+  }
+
+  async getUserByUsername(username: string): Promise<User | undefined> {
+    const result = await db.query.users.findFirst({
+      where: (users, { eq }) => eq(users.username, username),
+    });
+    return result;
+  }
+
+  async createUser(insertUser: InsertUser): Promise<User> {
+    const [user] = await db.insert(users).values(insertUser).returning();
+    return user;
+  }
+
+  async createContactInquiry(insertInquiry: InsertContactInquiry): Promise<ContactInquiry> {
+    const [inquiry] = await db
+      .insert(contactInquiries)
+      .values({
+        ...insertInquiry,
+        lastName: insertInquiry.lastName ?? null,
+        phone: insertInquiry.phone ?? null,
+        areasOfInterest: insertInquiry.areasOfInterest ?? null,
+        comments: insertInquiry.comments ?? null,
+      })
+      .returning();
+    return inquiry;
+  }
+
+  async getContactInquiries(): Promise<ContactInquiry[]> {
+    return db.query.contactInquiries.findMany({
+      orderBy: [desc(contactInquiries.createdAt)],
+    });
+  }
+}
+
+export const storage = new DbStorage();

@@ -8,6 +8,7 @@ import Home from "@/pages/home";
 import About from "@/pages/about";
 import Tutoring from "@/pages/tutoring";
 import Contact from "@/pages/contact";
+import Admin from "@/pages/admin";
 import NotFound from "@/pages/not-found";
 
 function ScrollToTop() {
@@ -29,6 +30,7 @@ function Router() {
         <Route path="/about" component={About} />
         <Route path="/tutoring" component={Tutoring} />
         <Route path="/contact" component={Contact} />
+        <Route path="/admin" component={Admin} />
         {/* Fallback to 404 */}
         <Route component={NotFound} />
       </Switch>

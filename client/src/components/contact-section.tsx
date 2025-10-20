@@ -22,12 +22,8 @@ export default function ContactSection() {
     resolver: zodResolver(insertContactInquirySchema),
     defaultValues: {
       firstName: "",
-      lastName: "",
       email: "",
-      phone: "",
       gradeLevel: "",
-      areasOfInterest: [],
-      comments: "",
     },
   });
 
