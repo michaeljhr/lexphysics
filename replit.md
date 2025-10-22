@@ -11,6 +11,7 @@ Preferred communication style: Simple, everyday language.
 ## Frontend Architecture
 - **Framework**: React with TypeScript using Vite as the build tool
 - **Routing**: wouter for client-side routing (lightweight alternative to React Router)
+- **Code Splitting**: React.lazy() with Suspense for on-demand page loading
 - **State Management**: TanStack Query (React Query) for server state management
 - **UI Components**: shadcn/ui component library built on Radix UI primitives
 - **Styling**: Tailwind CSS with CSS variables for theming and responsive design
