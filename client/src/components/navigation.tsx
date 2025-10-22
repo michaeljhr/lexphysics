@@ -17,13 +17,13 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-24">
           <div className="flex items-center">
             <div className="flex-shrink-0">
-              <Link href="/" className="flex items-center gap-2 hover:opacity-90 transition-opacity" data-testid="logo-main">
+              <Link href="/" className="flex items-center gap-2.5 hover:opacity-90 transition-opacity" data-testid="logo-main">
                 <img 
                   src={logoImage} 
                   alt="LexPhysics Logo" 
                   className="h-16 w-auto rounded-xl"
                 />
-                <span className="text-xl font-semibold text-gray-900">
+                <span className="text-xl font-bold bg-gradient-to-r from-amber-500 to-yellow-500 bg-clip-text text-transparent">
                   LexPhysics
                 </span>
               </Link>
