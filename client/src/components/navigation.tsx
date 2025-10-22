@@ -49,7 +49,7 @@ export default function Navigation() {
               </Link>
               <Link href="/contact">
                 <Button 
-                  className="bg-accent text-accent-foreground hover:bg-accent/90 transition-colors duration-200 rounded-full px-6 py-2"
+                  className="bg-gradient-to-r from-accent to-yellow-600 text-white hover:from-amber-600 hover:to-yellow-700 hover:scale-102 px-6 py-2 rounded-xl font-semibold shadow-md hover:shadow-lg transition-all duration-200"
                   data-testid="button-contact"
                 >
                   Get Started
@@ -93,7 +93,7 @@ export default function Navigation() {
               </Link>
               <Link href="/contact" onClick={closeMobileMenu}>
                 <Button 
-                  className="bg-accent text-accent-foreground hover:bg-accent/90 w-full mt-2 rounded-full"
+                  className="bg-gradient-to-r from-accent to-yellow-600 text-white hover:from-amber-600 hover:to-yellow-700 w-full mt-2 rounded-xl font-semibold shadow-md hover:shadow-lg transition-all duration-200"
                   data-testid="button-mobile-contact"
                 >
                   Get Started
