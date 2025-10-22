@@ -41,7 +41,7 @@ Preferred communication style: Simple, everyday language.
 - **Email Service**: Prepared for Nodemailer integration (currently logs inquiries)
 - **UI Components**: Radix UI primitives for accessible component foundation
 - **Deployment**: Replit-optimized with development banner and error handling
-- **Fonts**: Google Fonts integration (Inter, Architects Daughter, DM Sans, Fira Code, Geist Mono)
+- **Fonts**: Google Fonts integration (Inter only - optimized for performance)
 
 ## API Structure
 - **Contact Inquiries**: 
