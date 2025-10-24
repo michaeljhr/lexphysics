@@ -35,6 +35,7 @@ Preferred communication style: Simple, everyday language.
   - Production builds: Vite handles automatic CSS/JS minification with esbuild
   - Minimal external dependencies: Only Google Fonts (Inter) and Replit dev banner
   - Theme color meta tag for PWA support
+  - Favicon lazy loading: Injected after window load event for faster initial page render
 
 ## Backend Architecture
 - **Runtime**: Node.js with Express.js framework
@@ -124,6 +125,13 @@ Preferred communication style: Simple, everyday language.
 - No authentication (development only)
 
 ## Recent Changes (October 24, 2025)
+
+### Favicon Lazy Loading (October 24, 2025)
+- **Optimization**: Favicon now loads after the entire site finishes loading
+- **Implementation**: Removed immediate `<link rel="icon">` from HTML head
+- **Loading Strategy**: JavaScript dynamically injects favicon link after window "load" event
+- **Performance Benefit**: Prioritizes critical page content over favicon resource
+- **Format**: Optimized 16x16px WebP format (1.3KB)
 
 ### Database Simplification - User Registration System
 - **Complete Refactor**: Removed contact inquiry system entirely
