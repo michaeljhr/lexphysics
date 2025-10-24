@@ -47,14 +47,15 @@ Preferred communication style: Simple, everyday language.
 - **Primary Database**: PostgreSQL with Neon serverless configuration (using HTTP driver)
 - **ORM**: Drizzle ORM with TypeScript schema definitions
 - **Migration System**: Drizzle Kit for database schema migrations
-- **Active Storage**: Contact form submissions persisted to PostgreSQL database
-- **Schema Design**: Separate tables for users and contact inquiries with UUID primary keys
+- **Active Storage**: User registrations persisted to PostgreSQL database
+- **Schema Design**: Single `users` table with UUID primary keys
+  - Fields: id (varchar UUID), username (text, unique), email (text, unique), createdAt (timestamp)
 - **Database Driver**: Neon HTTP driver (not WebSocket-based) for reliability in Replit environment
 
 ## Authentication and Authorization
-- **Current State**: Basic user schema defined but not implemented in UI
-- **Planned Implementation**: Session-based authentication with PostgreSQL session storage
-- **Security**: Password storage and session management infrastructure prepared
+- **Current State**: Simplified user registration system (no authentication)
+- **User Data**: Only username, email, and registration timestamp are stored
+- **No Authentication**: Password field removed - system tracks basic user registrations only
 
 ## External Dependencies
 - **Database**: Neon PostgreSQL serverless database
@@ -64,12 +65,12 @@ Preferred communication style: Simple, everyday language.
 - **Fonts**: Google Fonts integration (Inter only - optimized for performance)
 
 ## API Structure
-- **Contact Inquiries**: 
-  - POST `/api/contact` - Create new inquiry with validation (3 required fields: firstName, email, gradeLevel)
-  - GET `/api/contact` - Retrieve all inquiries (admin endpoint)
-  - Success response triggers modal dialog with confirmation message: "We will contact you soon"
+- **User Registration**: 
+  - POST `/api/register` - Register new user with username and email (validates for duplicates)
+  - GET `/api/users` - Retrieve all registered users (admin endpoint)
+  - Returns user data: { id, username, email, createdAt }
 - **Admin Dashboard**: 
-  - Route: `/admin` - View all contact form submissions in table format (no authentication)
+  - Route: `/admin` - View all registered users in table format (no authentication)
 - **Contact Information**:
   - Email: lexphysics@gmail.com (mailto link on contact page)
   - Phone: 617-816-7321 (tel link on contact page)
@@ -112,15 +113,33 @@ Preferred communication style: Simple, everyday language.
 - Teaching approach philosophy
 
 ### Contact Page (/contact)
-- Contact form with validation (firstName, email, gradeLevel required)
-- Success dialog confirmation after submission
-- Email and phone contact information
+- Simple static contact information display
+- Email: lexphysics@gmail.com (mailto link)
+- Phone: 617-816-7321 (tel link)
+- Minimalist card-based design with backdrop blur effects
 
 ### Admin Dashboard (/admin)
-- View all contact form submissions in table format
+- View all registered users in table format
+- Displays: username, email, registration date
 - No authentication (development only)
 
 ## Recent Changes (October 24, 2025)
+
+### Database Simplification - User Registration System
+- **Complete Refactor**: Removed contact inquiry system entirely
+- **New Schema**: Simplified to single `users` table
+  - Fields: id (UUID), username (unique), email (unique), createdAt (timestamp)
+  - No password field - basic registration tracking only
+- **API Changes**:
+  - Replaced `/api/contact` endpoints with `/api/register` and `/api/users`
+  - POST `/api/register`: Creates new user with duplicate checking
+  - GET `/api/users`: Returns all registered users for admin
+- **Frontend Updates**:
+  - Contact page now shows static contact information only (no form)
+  - Admin dashboard displays registered users instead of contact inquiries
+  - Removed all contact form related components and validation
+- **Data Migration**: Cleared all existing database tables
+- **Purpose**: Simplified system to track only username, email, and registration timestamp
 
 ### Services Page Added
 - Created comprehensive /services page with full service catalogue
