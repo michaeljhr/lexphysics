@@ -18,11 +18,11 @@ Preferred communication style: Simple, everyday language.
 - **UI Components**: shadcn/ui component library built on Radix UI primitives
   - Dialog component for success modal after form submission
   - Accessible with ARIA attributes and keyboard navigation
-- **Styling**: Tailwind CSS with minimalist design approach
+- **Styling**: Tailwind CSS with extreme minimalist design approach
   - Clean, white space focused layouts
-  - Amber/yellow accent colors for energy and warmth
-  - Typography-driven hierarchy
-  - Subtle hover effects and transitions
+  - Grayscale color palette only (black, gray, white)
+  - Reduced typography sizes for subtle hierarchy
+  - Simple borders and minimal hover effects
 - **Form Handling**: React Hook Form with Zod validation for type-safe form management
 - **User Feedback**: Success dialog modal appears after contact form submission with branded messaging and confirmation
 - **Performance Optimizations**:
@@ -79,27 +79,34 @@ Preferred communication style: Simple, everyday language.
 - **Type Safety**: Full TypeScript coverage with shared types via Drizzle and Zod
 - **Responsive Design**: Mobile-first approach with Tailwind breakpoints
 - **Accessibility**: Built on Radix UI for WCAG compliance
-- **Minimalist Design**: Apple HIG-inspired minimalism with restraint and breathing room
-  - Typography-driven hierarchy
-  - Amber accents as energy points
-  - Clean white space and simple layouts
-  - Subtle animations and hover effects
+- **Extreme Minimalist Design**: Ultra-minimal approach with maximum restraint
+  - Grayscale-only color palette (no accent colors)
+  - Reduced typography sizes with font-normal/font-light weights
+  - Clean white space and simple gray borders
+  - Minimal hover effects (subtle border color changes only)
 
 ## Recent Changes (October 24, 2025)
 
-### Homepage Redesign - Minimalist Style
-- **Hero Section**: Redesigned with minimalist approach
-  - Logo prominently displayed at top
-  - Large headline: "Physics Tutoring, Reimagined"
-  - Sub-headline: "Peer-to-peer physics tutoring for K-12 students"
-  - Two CTAs: "Book a Free Trial Session" (primary) and "Learn More" (secondary)
-  - Clean gradient background with subtle amber decorations
+### Homepage Redesign - Extreme Minimalist Style
+- **Hero Section**: Ultra-minimal design
+  - Small logo at top (h-12)
+  - Moderate headline: "Physics Tutoring, Reimagined" (text-3xl/4xl, font-normal)
+  - Small sub-headline: "Peer-to-peer physics tutoring for K-12 students" (text-base/lg)
+  - Two CTAs: simple gray-900 buttons with minimal styling
+  - Clean white background (no gradients or decorations)
   
-- **Services Section**: New section showcasing flexible session types
+- **Services Section**: Minimalist session type showcase
   - Four service cards: 1-on-1, 1-on-2, 1-on-many, 2-on-1
-  - Each card displays icon, title, description, and student/tutor count
-  - Hover effects with amber accents
-  - Bottom CTA: "Book a Free Trial Session"
+  - Simple gray borders (border-gray-200, hover:border-gray-400)
+  - Small gray icons (no colored backgrounds)
+  - Reduced text sizes (text-sm, text-xs)
+  - Minimal hover effects
+  
+- **Navigation**: Extremely minimal header
+  - Small logo (h-8) with gray text
+  - Gray navigation links (text-gray-600)
+  - Simple gray-900 "Get Started" button
+  - Reduced height (h-16)
   
 - **Content Reorganization**:
   - Moved "Why Choose LexPhysics" content from homepage to about page
@@ -107,9 +114,9 @@ Preferred communication style: Simple, everyday language.
   - Homepage simplified to hero + services + footer
   - Removed lazy-loaded testimonials section for cleaner architecture
 
-- **Design Guidelines**: Created comprehensive design guidelines (design_guidelines.md)
-  - Minimalist design principles
-  - Typography system and spacing scale
-  - Component patterns and interactive elements
-  - Color palette with amber/yellow accents
-  - Accessibility standards
+- **Design Approach**: Extreme minimalism
+  - Grayscale-only color palette (removed all amber/yellow)
+  - Significantly reduced text sizes throughout
+  - font-normal and font-light weights (no bold)
+  - Simple borders instead of colored backgrounds
+  - Maximum white space and breathing room
