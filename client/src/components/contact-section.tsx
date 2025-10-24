@@ -85,7 +85,9 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-foreground mb-1">Phone</h4>
-                  <p className="text-muted-foreground">(555) 123-PHYSICS</p>
+                  <a href="tel:617-816-7321" className="text-muted-foreground hover:text-accent transition-colors" data-testid="link-phone">
+                    617-816-7321
+                  </a>
                 </div>
               </div>
             </div>
@@ -97,7 +99,9 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <h4 className="text-lg font-semibold text-foreground mb-1">Email</h4>
-                  <p className="text-muted-foreground">info@lexphysics.com</p>
+                  <a href="mailto:lexphysics@gmail.com" className="text-muted-foreground hover:text-accent transition-colors" data-testid="link-email">
+                    lexphysics@gmail.com
+                  </a>
                 </div>
               </div>
             </div>
