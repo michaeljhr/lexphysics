@@ -114,9 +114,13 @@ Preferred communication style: Simple, everyday language.
 - Teaching approach philosophy
 
 ### Contact Page (/contact)
-- Simple static contact information display
-- Email: lexphysics@gmail.com (mailto link)
-- Phone: 617-816-7321 (tel link)
+- User registration signup form with username and email fields
+- Form connects to PostgreSQL database via `/api/register` endpoint
+- Success feedback displayed after registration
+- Contact information display with email and phone links
+  - Email: lexphysics@gmail.com (mailto link)
+  - Phone: 617-816-7321 (tel link)
+- Two-column responsive grid layout (form + contact info)
 - Minimalist card-based design with backdrop blur effects
 
 ### Admin Dashboard (/admin)
@@ -125,6 +129,19 @@ Preferred communication style: Simple, everyday language.
 - No authentication (development only)
 
 ## Recent Changes (October 24, 2025)
+
+### User Registration Signup Form Added to Contact Page (October 24, 2025)
+- **Signup Form**: Small, minimalist form added to contact page
+  - Fields: username (required), email (required with validation)
+  - Connects to `/api/register` endpoint for database storage
+  - Form validation using react-hook-form with Zod schema
+  - Success message displayed after registration: "✓ Registration successful! We'll contact you soon."
+  - Error handling via toast notifications for duplicates
+- **Layout**: Two-column responsive grid
+  - Left: Signup form with username and email inputs
+  - Right: Contact information (email and phone links)
+- **Database Integration**: Users stored in PostgreSQL with username, email, and timestamp
+- **Design**: Matches minimalist Apple-inspired aesthetic with backdrop blur and soft shadows
 
 ### SPA Optimization & Zero External Dependencies (October 24, 2025)
 - **External Scripts Removed**: Complete removal of all external HTTP dependencies
