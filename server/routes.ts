@@ -1,23 +1,50 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
-import { insertContactInquirySchema } from "@shared/schema";
+import { insertUserSchema } from "@shared/schema";
 import { z } from "zod";
 
 export async function registerRoutes(app: Express): Promise<Server> {
-  // Contact inquiry route
-  app.post("/api/contact", async (req, res) => {
+  // User registration route
+  app.post("/api/register", async (req, res) => {
     try {
-      console.log("Received contact form submission:", req.body);
-      const validatedData = insertContactInquirySchema.parse(req.body);
-      console.log("Validation passed, creating inquiry in database...");
-      const inquiry = await storage.createContactInquiry(validatedData);
+      console.log("Received user registration:", { username: req.body.username, email: req.body.email });
+      const validatedData = insertUserSchema.parse(req.body);
       
-      // In a real application, you would send an email here using Nodemailer
-      // For now, we'll just log the inquiry
-      console.log("New contact inquiry received and saved:", inquiry);
+      // Check if username or email already exists
+      const existingUsername = await storage.getUserByUsername(validatedData.username);
+      if (existingUsername) {
+        return res.status(400).json({ 
+          success: false, 
+          message: "Username already exists" 
+        });
+      }
+
+      const existingEmail = await storage.getUserByEmail(validatedData.email);
+      if (existingEmail) {
+        return res.status(400).json({ 
+          success: false, 
+          message: "Email already exists" 
+        });
+      }
+
+      const user = await storage.createUser(validatedData);
+      console.log("User registered successfully:", { 
+        username: user.username, 
+        email: user.email, 
+        createdAt: user.createdAt 
+      });
       
-      res.json({ success: true, message: "Thank you for your inquiry! We'll contact you soon." });
+      res.json({ 
+        success: true, 
+        message: "Registration successful!",
+        user: {
+          id: user.id,
+          username: user.username,
+          email: user.email,
+          createdAt: user.createdAt
+        }
+      });
     } catch (error) {
       if (error instanceof z.ZodError) {
         console.error("Validation error:", error.errors);
@@ -27,7 +54,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
           errors: error.errors 
         });
       } else {
-        console.error("Error creating contact inquiry:", error);
+        console.error("Error creating user:", error);
         res.status(500).json({ 
           success: false, 
           message: "Something went wrong. Please try again later." 
@@ -36,16 +63,16 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
-  // Get all inquiries (for admin purposes)
-  app.get("/api/contact", async (req, res) => {
+  // Get all users (for admin purposes)
+  app.get("/api/users", async (req, res) => {
     try {
-      const inquiries = await storage.getContactInquiries();
-      res.json(inquiries);
+      const users = await storage.getAllUsers();
+      res.json(users);
     } catch (error) {
-      console.error("Error fetching contact inquiries:", error);
+      console.error("Error fetching users:", error);
       res.status(500).json({ 
         success: false, 
-        message: "Failed to fetch inquiries" 
+        message: "Failed to fetch users" 
       });
     }
   });

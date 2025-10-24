@@ -1,14 +1,13 @@
 import { useQuery } from "@tanstack/react-query";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
-import { type ContactInquiry } from "@shared/schema";
+import { type User } from "@shared/schema";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
-import { Badge } from "@/components/ui/badge";
 
 export default function Admin() {
-  const { data: inquiries, isLoading } = useQuery<ContactInquiry[]>({
-    queryKey: ["/api/contact"],
+  const { data: users, isLoading } = useQuery<User[]>({
+    queryKey: ["/api/users"],
   });
 
   const formatDate = (date: Date | string) => {
@@ -21,79 +20,44 @@ export default function Admin() {
     });
   };
 
-  const getGradeLevelLabel = (level: string) => {
-    const labels: Record<string, string> = {
-      elementary: "Elementary",
-      middle: "Middle School",
-      high: "High School",
-      ap: "AP Physics",
-      competition: "Competition",
-    };
-    return labels[level] || level;
-  };
-
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-background">
       <Navigation />
       <main className="pt-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <Card data-testid="admin-card">
             <CardHeader>
-              <CardTitle className="text-3xl font-bold">Contact Form Submissions</CardTitle>
-              <CardDescription>
-                View all student inquiries submitted through the contact form
+              <CardTitle className="text-2xl font-light text-gray-800">Registered Users</CardTitle>
+              <CardDescription className="text-sm text-gray-500 font-light">
+                View all users who have registered
               </CardDescription>
             </CardHeader>
             <CardContent>
               {isLoading ? (
                 <div className="text-center py-12" data-testid="loading-state">
-                  <p className="text-muted-foreground">Loading submissions...</p>
+                  <p className="text-gray-500 font-light">Loading users...</p>
                 </div>
-              ) : inquiries && inquiries.length > 0 ? (
+              ) : users && users.length > 0 ? (
                 <div className="overflow-x-auto">
-                  <Table data-testid="inquiries-table">
+                  <Table data-testid="users-table">
                     <TableHeader>
                       <TableRow>
-                        <TableHead>Date</TableHead>
-                        <TableHead>Name</TableHead>
-                        <TableHead>Email</TableHead>
-                        <TableHead>Phone</TableHead>
-                        <TableHead>Level</TableHead>
-                        <TableHead>Areas of Interest</TableHead>
-                        <TableHead>Comments</TableHead>
+                        <TableHead className="font-light text-gray-600">Username</TableHead>
+                        <TableHead className="font-light text-gray-600">Email</TableHead>
+                        <TableHead className="font-light text-gray-600">Registration Date</TableHead>
                       </TableRow>
                     </TableHeader>
                     <TableBody>
-                      {inquiries.map((inquiry) => (
-                        <TableRow key={inquiry.id} data-testid={`inquiry-row-${inquiry.id}`}>
-                          <TableCell className="whitespace-nowrap">
-                            {formatDate(inquiry.createdAt)}
+                      {users.map((user) => (
+                        <TableRow key={user.id} data-testid={`user-row-${user.id}`}>
+                          <TableCell className="font-light text-gray-800">
+                            {user.username}
                           </TableCell>
-                          <TableCell className="font-medium">
-                            {inquiry.firstName} {inquiry.lastName || ""}
+                          <TableCell className="font-light text-gray-600">
+                            {user.email}
                           </TableCell>
-                          <TableCell>{inquiry.email}</TableCell>
-                          <TableCell>{inquiry.phone || <span className="text-muted-foreground italic">N/A</span>}</TableCell>
-                          <TableCell>
-                            <Badge variant="secondary">
-                              {getGradeLevelLabel(inquiry.gradeLevel)}
-                            </Badge>
-                          </TableCell>
-                          <TableCell>
-                            <div className="flex flex-wrap gap-1">
-                              {inquiry.areasOfInterest && inquiry.areasOfInterest.length > 0 ? (
-                                inquiry.areasOfInterest.map((area, idx) => (
-                                  <Badge key={idx} variant="outline" className="text-xs">
-                                    {area}
-                                  </Badge>
-                                ))
-                              ) : (
-                                <span className="text-muted-foreground italic">None specified</span>
-                              )}
-                            </div>
-                          </TableCell>
-                          <TableCell className="max-w-xs">
-                            {inquiry.comments || <span className="text-muted-foreground italic">No comments</span>}
+                          <TableCell className="font-light text-gray-600">
+                            {formatDate(user.createdAt)}
                           </TableCell>
                         </TableRow>
                       ))}
@@ -102,7 +66,7 @@ export default function Admin() {
                 </div>
               ) : (
                 <div className="text-center py-12" data-testid="empty-state">
-                  <p className="text-muted-foreground">No submissions yet</p>
+                  <p className="text-gray-500 font-light">No users yet</p>
                 </div>
               )}
             </CardContent>
