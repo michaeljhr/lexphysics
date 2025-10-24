@@ -1,6 +1,6 @@
 # Overview
 
-LexPhysics is a physics education platform offering comprehensive tutoring services and study materials for students from elementary through high school levels, including AP Physics and competition preparation. The application features a modern landing page showcasing services, instructors, testimonials, and a contact form for student inquiries.
+LexPhysics is a physics education platform offering comprehensive tutoring services and study materials for students from elementary through high school levels, including AP Physics and competition preparation. The application features a minimalist landing page with clean design showcasing flexible session types (1-on-1, 1-on-2, 1-on-many, 2-on-1), clear CTAs, and a contact form for student inquiries.
 
 # User Preferences
 
@@ -11,21 +11,25 @@ Preferred communication style: Simple, everyday language.
 ## Frontend Architecture
 - **Framework**: React with TypeScript using Vite as the build tool
 - **Routing**: wouter for client-side routing (lightweight alternative to React Router)
-- **Code Splitting**: React.lazy() with Suspense for on-demand page loading
-  - Home page loaded eagerly (no lazy loading for landing page)
-  - Other pages (About, Tutoring, Contact, Admin) lazy loaded with individual Suspense boundaries
+- **Code Splitting**: Minimal lazy loading for optimal performance
+  - Home page loaded eagerly with all components
+  - Other pages (About, Contact, Admin) load directly without lazy boundaries
 - **State Management**: TanStack Query (React Query) for server state management
 - **UI Components**: shadcn/ui component library built on Radix UI primitives
   - Dialog component for success modal after form submission
   - Accessible with ARIA attributes and keyboard navigation
-- **Styling**: Tailwind CSS with CSS variables for theming and responsive design
+- **Styling**: Tailwind CSS with minimalist design approach
+  - Clean, white space focused layouts
+  - Amber/yellow accent colors for energy and warmth
+  - Typography-driven hierarchy
+  - Subtle hover effects and transitions
 - **Form Handling**: React Hook Form with Zod validation for type-safe form management
 - **User Feedback**: Success dialog modal appears after contact form submission with branded messaging and confirmation
 - **Performance Optimizations**:
   - Logo compressed from 154KB to 13KB (91% reduction) using aggressive optimization
-  - Logo lazy loaded after content for faster perceived performance
+  - Logo lazy loaded in hero section
   - Fonts optimized (Inter only with 4 weights)
-  - Below-the-fold content (testimonials) lazy loaded
+  - Removed unnecessary code splitting for cleaner architecture
   - First contentful paint: ~136ms
 
 ## Backend Architecture
@@ -75,3 +79,37 @@ Preferred communication style: Simple, everyday language.
 - **Type Safety**: Full TypeScript coverage with shared types via Drizzle and Zod
 - **Responsive Design**: Mobile-first approach with Tailwind breakpoints
 - **Accessibility**: Built on Radix UI for WCAG compliance
+- **Minimalist Design**: Apple HIG-inspired minimalism with restraint and breathing room
+  - Typography-driven hierarchy
+  - Amber accents as energy points
+  - Clean white space and simple layouts
+  - Subtle animations and hover effects
+
+## Recent Changes (October 24, 2025)
+
+### Homepage Redesign - Minimalist Style
+- **Hero Section**: Redesigned with minimalist approach
+  - Logo prominently displayed at top
+  - Large headline: "Physics Tutoring, Reimagined"
+  - Sub-headline: "Peer-to-peer physics tutoring for K-12 students"
+  - Two CTAs: "Book a Free Trial Session" (primary) and "Learn More" (secondary)
+  - Clean gradient background with subtle amber decorations
+  
+- **Services Section**: New section showcasing flexible session types
+  - Four service cards: 1-on-1, 1-on-2, 1-on-many, 2-on-1
+  - Each card displays icon, title, description, and student/tutor count
+  - Hover effects with amber accents
+  - Bottom CTA: "Book a Free Trial Session"
+  
+- **Content Reorganization**:
+  - Moved "Why Choose LexPhysics" content from homepage to about page
+  - About page now includes benefit cards, qualifications, and approach statement
+  - Homepage simplified to hero + services + footer
+  - Removed lazy-loaded testimonials section for cleaner architecture
+
+- **Design Guidelines**: Created comprehensive design guidelines (design_guidelines.md)
+  - Minimalist design principles
+  - Typography system and spacing scale
+  - Component patterns and interactive elements
+  - Color palette with amber/yellow accents
+  - Accessibility standards
