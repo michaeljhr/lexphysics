@@ -7,7 +7,7 @@ export default function ServicesSection() {
     {
       icon: User,
       title: "1-on-1",
-      description: "Personalized attention focused entirely on your learning goals and pace.",
+      description: "Personalized attention focused on your learning goals.",
       students: "1 student",
       tutors: "1 tutor",
       testId: "service-1on1"
@@ -15,7 +15,7 @@ export default function ServicesSection() {
     {
       icon: UserPlus,
       title: "1-on-2",
-      description: "Learn with a partner while getting individual guidance from your tutor.",
+      description: "Learn with a partner while getting individual guidance.",
       students: "2 students",
       tutors: "1 tutor",
       testId: "service-1on2"
@@ -23,7 +23,7 @@ export default function ServicesSection() {
     {
       icon: UsersRound,
       title: "1-on-Many",
-      description: "Small group sessions that encourage collaborative learning and discussion.",
+      description: "Small group sessions with collaborative learning.",
       students: "3-5 students",
       tutors: "1 tutor",
       testId: "service-1onmany"
@@ -31,7 +31,7 @@ export default function ServicesSection() {
     {
       icon: Users,
       title: "2-on-1",
-      description: "Two expert tutors provide comprehensive support and diverse perspectives.",
+      description: "Two tutors provide comprehensive support.",
       students: "1 student",
       tutors: "2 tutors",
       testId: "service-2on1"
@@ -39,40 +39,40 @@ export default function ServicesSection() {
   ];
 
   return (
-    <section id="services" className="py-24 bg-white" data-testid="section-services">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4" data-testid="heading-services">
+    <section id="services" className="py-16 bg-gray-50" data-testid="section-services">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center mb-12">
+          <h2 className="text-2xl md:text-3xl font-normal text-gray-900 mb-2" data-testid="heading-services">
             Flexible Learning Options
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto font-light" data-testid="text-services-subtitle">
-            Choose the tutoring format that works best for you
+          <p className="text-sm text-gray-600 font-light" data-testid="text-services-subtitle">
+            Choose the format that works best for you
           </p>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
           {sessionTypes.map((session) => {
             const Icon = session.icon;
             return (
               <div 
                 key={session.title}
-                className="bg-white border-2 border-gray-200 rounded-lg p-8 hover:border-amber-400 hover:shadow-xl transition-all duration-200 group"
+                className="bg-white border border-gray-200 rounded p-6 hover:border-gray-400 transition-colors duration-200"
                 data-testid={session.testId}
               >
-                <div className="flex flex-col items-center text-center space-y-4">
-                  <div className="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center group-hover:bg-amber-500 transition-colors duration-200">
-                    <Icon className="h-8 w-8 text-amber-600 group-hover:text-white transition-colors duration-200" />
+                <div className="flex flex-col items-center text-center space-y-3">
+                  <div className="w-10 h-10 flex items-center justify-center">
+                    <Icon className="h-5 w-5 text-gray-900" strokeWidth={1.5} />
                   </div>
                   
-                  <h3 className="text-2xl font-bold text-gray-900" data-testid={`heading-${session.testId}`}>
+                  <h3 className="text-lg font-normal text-gray-900" data-testid={`heading-${session.testId}`}>
                     {session.title}
                   </h3>
                   
-                  <p className="text-gray-600 leading-relaxed min-h-[4rem]" data-testid={`text-${session.testId}-description`}>
+                  <p className="text-sm text-gray-600 leading-relaxed font-light" data-testid={`text-${session.testId}-description`}>
                     {session.description}
                   </p>
                   
-                  <div className="pt-4 space-y-1 text-sm text-gray-500 border-t border-gray-200 w-full">
+                  <div className="pt-3 space-y-0.5 text-xs text-gray-500 border-t border-gray-200 w-full font-light">
                     <div data-testid={`text-${session.testId}-students`}>{session.students}</div>
                     <div data-testid={`text-${session.testId}-tutors`}>{session.tutors}</div>
                   </div>
@@ -83,10 +83,10 @@ export default function ServicesSection() {
         </div>
 
         {/* CTA */}
-        <div className="text-center mt-16">
+        <div className="text-center mt-12">
           <Link href="/contact">
             <Button 
-              className="bg-amber-500 text-white hover:bg-amber-600 px-10 py-6 rounded-lg font-semibold text-lg transition-all duration-200 shadow-lg hover:shadow-xl hover:scale-105"
+              className="bg-gray-900 text-white hover:bg-gray-800 px-6 py-2 rounded text-sm font-normal transition-colors duration-200"
               data-testid="button-book-session"
             >
               Book a Free Trial Session
