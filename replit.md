@@ -85,7 +85,47 @@ Preferred communication style: Simple, everyday language.
   - Clean white space and simple gray borders
   - Minimal hover effects (subtle border color changes only)
 
+## Page Structure
+
+### Homepage (/)
+- Hero section with tagline "Physics Tutoring, Reimagined"
+- Service formats overview (4 cards)
+- Footer with contact links
+
+### Services Page (/services)
+- Comprehensive catalogue of all tutoring services
+- **Service Formats**: One-on-One, Group Sessions, Exam Preparation, Online Sessions
+- **Session Structure**: 1-hour online sessions with practice problems and notes
+- **Levels Taught**: Middle School, High School, AP Physics, Competition (Physics Olympiad, F=ma)
+- **Subjects Covered**: 
+  - Physics: Mechanics, E&M, Waves & Optics, Thermodynamics, Modern Physics
+  - Related Math: Calculus, Trigonometry, Algebra, Vectors & Geometry
+- **CTA**: Book Free Trial button linking to contact page
+
+### About Page (/about)
+- Benefits of choosing LexPhysics
+- Qualifications and experience
+- Teaching approach philosophy
+
+### Contact Page (/contact)
+- Contact form with validation (firstName, email, gradeLevel required)
+- Success dialog confirmation after submission
+- Email and phone contact information
+
+### Admin Dashboard (/admin)
+- View all contact form submissions in table format
+- No authentication (development only)
+
 ## Recent Changes (October 24, 2025)
+
+### Services Page Added
+- Created comprehensive /services page with full service catalogue
+- Organized into 6 sections: hero, service formats, session structure, levels, subjects, CTA
+- Lists all 4 service formats: one-on-one, group, exam prep, online
+- Details 4 grade levels: middle school, high school, AP Physics, competition
+- Catalogs Physics topics (5) and Related Math topics (4)
+- Updated navigation from "Tutoring" to "Services" with /services route
+- Apple-inspired design matching site aesthetic (backdrop blur, soft shadows, grayscale)
 
 ### Homepage Redesign - Apple-Inspired Minimalist Style
 - **Hero Section**: Apple-inspired soft design
