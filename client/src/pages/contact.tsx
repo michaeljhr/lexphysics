@@ -4,9 +4,9 @@ import Footer from "@/components/footer";
 
 export default function Contact() {
   return (
-    <div className="min-h-screen bg-background text-foreground font-sans">
+    <div className="min-h-screen bg-white font-sans">
       <Navigation />
-      <div className="pt-16">
+      <div className="pt-14">
         <ContactSection />
       </div>
       <Footer />

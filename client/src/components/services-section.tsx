@@ -1,6 +1,4 @@
 import { User, Users, UsersRound, UserPlus } from "lucide-react";
-import { Link } from "wouter";
-import { Button } from "@/components/ui/button";
 
 export default function ServicesSection() {
   const sessionTypes = [
@@ -80,18 +78,6 @@ export default function ServicesSection() {
               </div>
             );
           })}
-        </div>
-
-        {/* CTA */}
-        <div className="text-center mt-16">
-          <Link href="/contact">
-            <Button 
-              className="bg-gray-900 text-white hover:bg-gray-800 px-6 py-2.5 rounded-full text-sm font-light transition-all duration-300 shadow-sm hover:shadow-md"
-              data-testid="button-book-session"
-            >
-              Book a Free Trial Session
-            </Button>
-          </Link>
         </div>
       </div>
     </section>
