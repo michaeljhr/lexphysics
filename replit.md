@@ -26,11 +26,12 @@ Preferred communication style: Simple, everyday language.
 - **Form Handling**: React Hook Form with Zod validation for type-safe form management
 - **User Feedback**: Success dialog modal appears after contact form submission with branded messaging and confirmation
 - **Performance Optimizations**:
-  - Logo compressed from 154KB to 13KB (91% reduction) using aggressive optimization
-  - Logo lazy loaded in hero section
-  - Fonts optimized (Inter only with 4 weights)
-  - Removed unnecessary code splitting for cleaner architecture
-  - First contentful paint: ~136ms
+  - Font loading: Inter with 5 weights (300, 400, 500, 600, 700) with preload directive
+  - Resource hints: preconnect to Google Fonts for faster connection
+  - Code splitting: Lazy loading for all non-home pages (About, Services, Contact, Admin)
+  - Bundle optimization: Removed 5 unused components (materials-section, team, testimonials, old tutoring page)
+  - No external images on homepage for instant first paint
+  - Theme color meta tag for PWA support
 
 ## Backend Architecture
 - **Runtime**: Node.js with Express.js framework
