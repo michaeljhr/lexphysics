@@ -4,7 +4,7 @@ export default function ServicesSection() {
   const sessionTypes = [
     {
       icon: User,
-      title: "1-on-1",
+      title: "1-to-1",
       description: "Individual attention.",
       students: "1 student",
       tutors: "1 tutor",
@@ -12,7 +12,7 @@ export default function ServicesSection() {
     },
     {
       icon: UserPlus,
-      title: "1-on-2",
+      title: "1-to-2",
       description: "Learn with a partner.",
       students: "2 students",
       tutors: "1 tutor",
@@ -20,7 +20,7 @@ export default function ServicesSection() {
     },
     {
       icon: UsersRound,
-      title: "1-on-Many",
+      title: "1-to-Many",
       description: "Small group sessions.",
       students: "3-5 students",
       tutors: "1 tutor",
@@ -28,7 +28,7 @@ export default function ServicesSection() {
     },
     {
       icon: Users,
-      title: "2-on-1",
+      title: "2-to-1",
       description: "Two tutors.",
       students: "1 student",
       tutors: "2 tutors",
