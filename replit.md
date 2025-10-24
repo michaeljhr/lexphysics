@@ -87,36 +87,47 @@ Preferred communication style: Simple, everyday language.
 
 ## Recent Changes (October 24, 2025)
 
-### Homepage Redesign - Extreme Minimalist Style
-- **Hero Section**: Ultra-minimal design
-  - Small logo at top (h-12)
-  - Moderate headline: "Physics Tutoring, Reimagined" (text-3xl/4xl, font-normal)
-  - Small sub-headline: "Peer-to-peer physics tutoring for K-12 students" (text-base/lg)
-  - Two CTAs: simple gray-900 buttons with minimal styling
-  - Clean white background (no gradients or decorations)
+### Homepage Redesign - Apple-Inspired Minimalist Style
+- **Hero Section**: Apple-inspired soft design
+  - No logo in hero (only in navigation top-left)
+  - Headline: "Physics Tutoring, Reimagined" (text-3xl/4xl, font-light)
+  - Soft text colors: gray-800 for headline, gray-500 for subtitle
+  - Two CTAs: rounded-full buttons with smooth transitions
+  - More vertical spacing (py-20, space-y-10)
+  - Clean white background with subtle aesthetics
   
-- **Services Section**: Minimalist session type showcase
-  - Four service cards: 1-on-1, 1-on-2, 1-on-many, 2-on-1
-  - Simple gray borders (border-gray-200, hover:border-gray-400)
-  - Small gray icons (no colored backgrounds)
-  - Reduced text sizes (text-sm, text-xs)
-  - Minimal hover effects
+- **Services Section**: Soft, blended card design
+  - Four service cards with ultra-brief descriptions
+  - Backdrop blur effects: bg-white/60 backdrop-blur-sm
+  - Soft shadows: shadow-sm hover:shadow-md (no borders)
+  - Rounded-2xl cards with smooth hover transitions
+  - Very light icons (gray-600, strokeWidth 1.25)
+  - Blended background: bg-gray-50/50
+  - Minimal text: "Individual attention", "Learn with a partner", etc.
   
-- **Navigation**: Extremely minimal header
-  - Small logo (h-8) with gray text
-  - Gray navigation links (text-gray-600)
-  - Simple gray-900 "Get Started" button
-  - Reduced height (h-16)
+- **Navigation**: Apple-like translucent header
+  - Ultra-minimal: h-14 with backdrop-blur-md
+  - Translucent background: bg-white/80
+  - Softer border: border-gray-100/50
+  - Small logo (h-7) with font-light text
+  - Soft navigation links: gray-500 → gray-800 on hover
+  - Rounded-full "Get Started" button
+  - Smooth 300ms transitions
   
 - **Content Reorganization**:
+  - Removed center logo from hero section
   - Moved "Why Choose LexPhysics" content from homepage to about page
   - About page now includes benefit cards, qualifications, and approach statement
   - Homepage simplified to hero + services + footer
   - Removed lazy-loaded testimonials section for cleaner architecture
 
-- **Design Approach**: Extreme minimalism
-  - Grayscale-only color palette (removed all amber/yellow)
-  - Significantly reduced text sizes throughout
-  - font-normal and font-light weights (no bold)
-  - Simple borders instead of colored backgrounds
-  - Maximum white space and breathing room
+- **Apple-Inspired Design Elements**:
+  - Backdrop blur effects throughout (bg-white/80, bg-white/60)
+  - Soft shadows instead of hard borders (shadow-sm, shadow-md)
+  - Rounded-full buttons for softer appearance
+  - Translucent backgrounds for depth and layering
+  - Reduced contrast with softer grays (gray-500, gray-600, gray-800)
+  - font-light typography for elegance
+  - Longer transitions (300ms) for smooth interactions
+  - More white space and breathing room
+  - Grayscale-only palette (no accent colors)
