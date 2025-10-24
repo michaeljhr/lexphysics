@@ -2,7 +2,6 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { Link } from "wouter";
-import logoImage from "@assets/lexphysics_2_1756519143051.png";
 
 export default function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -19,9 +18,10 @@ export default function Navigation() {
             <div className="flex-shrink-0">
               <Link href="/" className="flex items-center gap-2.5 hover:opacity-90 transition-opacity" data-testid="logo-main">
                 <img 
-                  src={logoImage} 
+                  src="/logo.png" 
                   alt="LexPhysics Logo" 
                   className="h-16 w-auto rounded-xl"
+                  loading="eager"
                 />
                 <span className="text-xl font-bold bg-gradient-to-r from-amber-500 to-yellow-500 bg-clip-text text-transparent">
                   LexPhysics
