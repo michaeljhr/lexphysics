@@ -4,7 +4,7 @@ import Footer from "@/components/footer";
 
 export default function About() {
   return (
-    <div className="min-h-screen bg-white font-sans">
+    <div className="min-h-screen bg-background font-sans">
       <Navigation />
       <div className="pt-14">
         <AboutSection />

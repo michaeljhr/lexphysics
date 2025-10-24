@@ -4,9 +4,9 @@ import Footer from "@/components/footer";
 
 export default function Tutoring() {
   return (
-    <div className="min-h-screen bg-background text-foreground font-sans">
+    <div className="min-h-screen bg-background font-sans">
       <Navigation />
-      <div className="pt-16">
+      <div className="pt-14">
         <ServicesSection />
       </div>
       <Footer />
