@@ -28,9 +28,12 @@ Preferred communication style: Simple, everyday language.
 - **Performance Optimizations**:
   - Font loading: Inter with 5 weights (300, 400, 500, 600, 700) with preload directive
   - Resource hints: preconnect to Google Fonts for faster connection
+  - Script optimization: Non-critical scripts deferred (Replit dev banner)
   - Code splitting: Lazy loading for all non-home pages (About, Services, Contact, Admin)
   - Bundle optimization: Removed 5 unused components (materials-section, team, testimonials, old tutoring page)
   - No external images on homepage for instant first paint
+  - Production builds: Vite handles automatic CSS/JS minification with esbuild
+  - Minimal external dependencies: Only Google Fonts (Inter) and Replit dev banner
   - Theme color meta tag for PWA support
 
 ## Backend Architecture
