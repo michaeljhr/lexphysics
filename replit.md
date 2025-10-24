@@ -130,4 +130,7 @@ Preferred communication style: Simple, everyday language.
   - font-light typography for elegance
   - Longer transitions (300ms) for smooth interactions
   - More white space and breathing room
-  - Grayscale-only palette (no accent colors)
+  - Pure grayscale-only palette (no accent colors)
+  - Text-only logo (no image logo)
+  - Complete removal of all yellow/amber colors from CSS variables
+  - All pages use design tokens (bg-background) for theme consistency
