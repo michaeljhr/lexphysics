@@ -7,7 +7,7 @@ export default function ServicesSection() {
     {
       icon: User,
       title: "1-on-1",
-      description: "Personalized attention focused on your learning goals.",
+      description: "Individual attention.",
       students: "1 student",
       tutors: "1 tutor",
       testId: "service-1on1"
@@ -15,7 +15,7 @@ export default function ServicesSection() {
     {
       icon: UserPlus,
       title: "1-on-2",
-      description: "Learn with a partner while getting individual guidance.",
+      description: "Learn with a partner.",
       students: "2 students",
       tutors: "1 tutor",
       testId: "service-1on2"
@@ -23,7 +23,7 @@ export default function ServicesSection() {
     {
       icon: UsersRound,
       title: "1-on-Many",
-      description: "Small group sessions with collaborative learning.",
+      description: "Small group sessions.",
       students: "3-5 students",
       tutors: "1 tutor",
       testId: "service-1onmany"
@@ -31,7 +31,7 @@ export default function ServicesSection() {
     {
       icon: Users,
       title: "2-on-1",
-      description: "Two tutors provide comprehensive support.",
+      description: "Two tutors.",
       students: "1 student",
       tutors: "2 tutors",
       testId: "service-2on1"

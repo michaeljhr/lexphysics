@@ -6,18 +6,6 @@ export default function HeroSection() {
     <section id="home" className="relative min-h-[75vh] flex items-center justify-center bg-white" data-testid="section-hero">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 relative z-10">
         <div className="text-center max-w-3xl mx-auto space-y-8">
-          {/* Logo */}
-          <div className="flex justify-center mb-6" data-testid="logo-container">
-            <img 
-              src="/logo.png" 
-              alt="LexPhysics Logo" 
-              className="h-12 w-auto opacity-90"
-              loading="lazy"
-              decoding="async"
-              data-testid="img-logo"
-            />
-          </div>
-          
           {/* Headline */}
           <div className="space-y-4">
             <h1 className="text-3xl md:text-4xl font-normal leading-tight text-gray-900" data-testid="heading-hero">
