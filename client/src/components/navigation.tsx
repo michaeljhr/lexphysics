@@ -21,7 +21,8 @@ export default function Navigation() {
                   src="/logo.png" 
                   alt="LexPhysics Logo" 
                   className="h-16 w-auto rounded-xl"
-                  loading="eager"
+                  loading="lazy"
+                  decoding="async"
                 />
                 <span className="text-xl font-bold bg-gradient-to-r from-amber-500 to-yellow-500 bg-clip-text text-transparent">
                   LexPhysics
