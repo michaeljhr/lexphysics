@@ -35,11 +35,11 @@ export default function Navigation() {
                 About
               </Link>
               <Link 
-                href="/tutoring"
+                href="/services"
                 className="text-gray-500 hover:text-gray-800 transition-colors duration-300 text-sm font-light"
                 data-testid="link-services"
               >
-                Tutoring
+                Services
               </Link>
               <Link href="/contact">
                 <Button 
@@ -78,12 +78,12 @@ export default function Navigation() {
                 About
               </Link>
               <Link 
-                href="/tutoring"
+                href="/services"
                 onClick={closeMobileMenu}
                 className="block text-gray-500 hover:text-gray-800 px-3 py-2 text-sm font-light w-full text-left"
                 data-testid="link-mobile-services"
               >
-                Tutoring
+                Services
               </Link>
               <Link href="/contact" onClick={closeMobileMenu}>
                 <Button 

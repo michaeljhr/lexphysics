@@ -7,7 +7,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Home from "@/pages/home";
 
 const About = lazy(() => import("@/pages/about"));
-const Tutoring = lazy(() => import("@/pages/tutoring"));
+const Services = lazy(() => import("@/pages/services"));
 const Contact = lazy(() => import("@/pages/contact"));
 const Admin = lazy(() => import("@/pages/admin"));
 const NotFound = lazy(() => import("@/pages/not-found"));
@@ -33,9 +33,9 @@ function Router() {
             <About />
           </Suspense>
         </Route>
-        <Route path="/tutoring">
+        <Route path="/services">
           <Suspense fallback={<PageLoader />}>
-            <Tutoring />
+            <Services />
           </Suspense>
         </Route>
         <Route path="/contact">
