@@ -12,10 +12,18 @@ Preferred communication style: Simple, everyday language.
 - **Framework**: React with TypeScript using Vite as the build tool
 - **Routing**: wouter for client-side routing (lightweight alternative to React Router)
 - **Code Splitting**: React.lazy() with Suspense for on-demand page loading
+  - Home page loaded eagerly (no lazy loading for landing page)
+  - Other pages (About, Tutoring, Contact, Admin) lazy loaded with individual Suspense boundaries
 - **State Management**: TanStack Query (React Query) for server state management
 - **UI Components**: shadcn/ui component library built on Radix UI primitives
 - **Styling**: Tailwind CSS with CSS variables for theming and responsive design
 - **Form Handling**: React Hook Form with Zod validation for type-safe form management
+- **Performance Optimizations**:
+  - Logo compressed from 154KB to 104KB (32% reduction) using optipng
+  - Logo preloaded in HTML head for instant visibility
+  - Fonts optimized (Inter only with 4 weights)
+  - Below-the-fold content (testimonials) lazy loaded
+  - First contentful paint: ~136ms
 
 ## Backend Architecture
 - **Runtime**: Node.js with Express.js framework
@@ -50,6 +58,9 @@ Preferred communication style: Simple, everyday language.
   - GET `/api/contact` - Retrieve all inquiries (admin endpoint)
 - **Admin Dashboard**: 
   - Route: `/admin` - View all contact form submissions in table format (no authentication)
+- **Contact Information**:
+  - Email: lexphysics@gmail.com (mailto link on contact page)
+  - Phone: 617-816-7321 (tel link on contact page)
 - **Error Handling**: Centralized error middleware with status code mapping
 - **Request Logging**: Custom middleware for API request/response logging
 - **Data Validation**: Zod schemas shared between client and server
