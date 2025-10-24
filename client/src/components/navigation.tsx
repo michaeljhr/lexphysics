@@ -16,14 +16,7 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-14">
           <div className="flex items-center">
             <div className="flex-shrink-0">
-              <Link href="/" className="flex items-center gap-2 hover:opacity-70 transition-opacity duration-300" data-testid="logo-main">
-                <img 
-                  src="/logo.png" 
-                  alt="LexPhysics Logo" 
-                  className="h-7 w-auto"
-                  loading="lazy"
-                  decoding="async"
-                />
+              <Link href="/" className="hover:opacity-70 transition-opacity duration-300" data-testid="logo-main">
                 <span className="text-base font-light text-gray-800">
                   LexPhysics
                 </span>

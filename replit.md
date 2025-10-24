@@ -109,7 +109,7 @@ Preferred communication style: Simple, everyday language.
   - Ultra-minimal: h-14 with backdrop-blur-md
   - Translucent background: bg-white/80
   - Softer border: border-gray-100/50
-  - Small logo (h-7) with font-light text
+  - Text-only logo: "LexPhysics" with font-light (no image)
   - Soft navigation links: gray-500 → gray-800 on hover
   - Rounded-full "Get Started" button
   - Smooth 300ms transitions
