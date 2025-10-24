@@ -6,17 +6,19 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
 import { insertContactInquirySchema, type InsertContactInquiry } from "@shared/schema";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, CheckCircle } from "lucide-react";
 
 export default function ContactSection() {
   const { toast } = useToast();
   const queryClient = useQueryClient();
+  const [showSuccessDialog, setShowSuccessDialog] = useState(false);
 
   const form = useForm<InsertContactInquiry>({
     resolver: zodResolver(insertContactInquirySchema),
@@ -33,11 +35,8 @@ export default function ContactSection() {
       return response.json();
     },
     onSuccess: (data) => {
-      toast({
-        title: "Success!",
-        description: data.message,
-      });
       form.reset();
+      setShowSuccessDialog(true);
       queryClient.invalidateQueries({ queryKey: ["/api/contact"] });
     },
     onError: (error) => {
@@ -138,7 +137,7 @@ export default function ContactSection() {
                       render={({ field }) => (
                         <FormItem>
                           <FormLabel>Level</FormLabel>
-                          <Select onValueChange={field.onChange} defaultValue={field.value}>
+                          <Select onValueChange={field.onChange} value={field.value}>
                             <FormControl>
                               <SelectTrigger data-testid="select-grade-level">
                                 <SelectValue placeholder="Grade level" />
@@ -191,6 +190,31 @@ export default function ContactSection() {
           </div>
         </div>
       </div>
+
+      <Dialog open={showSuccessDialog} onOpenChange={setShowSuccessDialog}>
+        <DialogContent className="sm:max-w-md" data-testid="success-dialog">
+          <DialogHeader className="text-center">
+            <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-green-500 to-emerald-500">
+              <CheckCircle className="h-8 w-8 text-white" />
+            </div>
+            <DialogTitle className="text-2xl font-bold text-center" data-testid="dialog-title">
+              Request Submitted Successfully!
+            </DialogTitle>
+            <DialogDescription className="text-center text-base pt-4" data-testid="dialog-description">
+              Thank you for your interest in LexPhysics! We've received your request and will contact you soon to discuss your physics learning journey.
+            </DialogDescription>
+          </DialogHeader>
+          <div className="flex justify-center pt-4">
+            <Button 
+              onClick={() => setShowSuccessDialog(false)}
+              className="bg-gradient-to-r from-accent to-yellow-600 text-white hover:from-amber-600 hover:to-yellow-700 px-8 py-2 rounded-xl font-semibold"
+              data-testid="button-close-dialog"
+            >
+              Got it!
+            </Button>
+          </div>
+        </DialogContent>
+      </Dialog>
     </section>
   );
 }
