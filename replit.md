@@ -26,16 +26,16 @@ Preferred communication style: Simple, everyday language.
 - **Form Handling**: React Hook Form with Zod validation for type-safe form management
 - **User Feedback**: Success dialog modal appears after contact form submission with branded messaging and confirmation
 - **Performance Optimizations**:
-  - Font loading: Inter with 5 weights (300, 400, 500, 600, 700) with preload directive
-  - Resource hints: preconnect to Google Fonts for faster connection
-  - Script optimization: Non-critical scripts deferred (Replit dev banner)
+  - Font loading: System font stack (no external fonts) for instant rendering
+  - Zero external scripts: All Google Fonts and CDN dependencies removed
   - Code splitting: Lazy loading for all non-home pages (About, Services, Contact, Admin)
   - Bundle optimization: Removed 5 unused components (materials-section, team, testimonials, old tutoring page)
   - No external images on homepage for instant first paint
   - Production builds: Vite handles automatic CSS/JS minification with esbuild
-  - Minimal external dependencies: Only Google Fonts (Inter) and Replit dev banner
+  - Zero external dependencies: Fully self-contained application
   - Theme color meta tag for PWA support
   - Favicon lazy loading: Injected after window load event for faster initial page render
+  - Browser caching: Aggressive 1-year caching for static assets in production, no-cache for HTML
 
 ## Backend Architecture
 - **Runtime**: Node.js with Express.js framework
@@ -62,8 +62,8 @@ Preferred communication style: Simple, everyday language.
 - **Database**: Neon PostgreSQL serverless database
 - **Email Service**: Prepared for Nodemailer integration (currently logs inquiries)
 - **UI Components**: Radix UI primitives for accessible component foundation
-- **Deployment**: Replit-optimized with development banner and error handling
-- **Fonts**: Google Fonts integration (Inter only - optimized for performance)
+- **Deployment**: Replit-optimized
+- **Fonts**: System font stack (zero external dependencies)
 
 ## API Structure
 - **User Registration**: 
@@ -125,6 +125,21 @@ Preferred communication style: Simple, everyday language.
 - No authentication (development only)
 
 ## Recent Changes (October 24, 2025)
+
+### SPA Optimization & Zero External Dependencies (October 24, 2025)
+- **External Scripts Removed**: Complete removal of all external HTTP dependencies
+  - Removed Google Fonts (preconnect, preload, stylesheet links)
+  - Removed Replit dev banner external script
+  - Replaced with system font stack: `-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', etc.`
+- **SPA Confirmed**: Application fully operates as Single-Page App
+  - Client-side routing via wouter (no page reloads)
+  - Lazy loading for non-home pages
+  - Single index.html serves all routes
+- **Browser Caching Enabled**: Production-only Cache-Control headers
+  - Static assets (JS, CSS, images): 1-year cache, immutable
+  - HTML files: no-cache for fresh content
+  - Development mode: no caching (preserves HMR)
+- **Performance Benefits**: Zero external HTTP requests, instant font rendering, reduced bandwidth
 
 ### Favicon Lazy Loading (October 24, 2025)
 - **Optimization**: Favicon now loads after the entire site finishes loading
