@@ -1,0 +1,917 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LexPhysics - Expert Physics Tutoring for Students</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    borderRadius: {
+                        lg: "var(--radius)",
+                        md: "calc(var(--radius) - 2px)",
+                        sm: "calc(var(--radius) - 4px)",
+                    },
+                    colors: {
+                        background: "var(--background)",
+                        foreground: "var(--foreground)",
+                        card: {
+                            DEFAULT: "var(--card)",
+                            foreground: "var(--card-foreground)",
+                        },
+                        primary: {
+                            DEFAULT: "var(--primary)",
+                            foreground: "var(--primary-foreground)",
+                        },
+                        secondary: {
+                            DEFAULT: "var(--secondary)",
+                            foreground: "var(--secondary-foreground)",
+                        },
+                        muted: {
+                            DEFAULT: "var(--muted)",
+                            foreground: "var(--muted-foreground)",
+                        },
+                        accent: {
+                            DEFAULT: "var(--accent)",
+                            foreground: "var(--accent-foreground)",
+                        },
+                        border: "var(--border)",
+                        input: "var(--input)",
+                        ring: "var(--ring)",
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "system-ui", "sans-serif"],
+                    }
+                },
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --background: hsl(0 0% 100%);
+            --foreground: hsl(224 15% 15%);
+            --card: hsl(0 0% 100%);
+            --card-foreground: hsl(224 15% 15%);
+            --primary: hsl(220 80% 35%);
+            --primary-foreground: hsl(0 0% 98%);
+            --secondary: hsl(180 60% 45%);
+            --secondary-foreground: hsl(0 0% 98%);
+            --muted: hsl(220 15% 95%);
+            --muted-foreground: hsl(220 10% 45%);
+            --accent: hsl(140 70% 50%);
+            --accent-foreground: hsl(0 0% 98%);
+            --border: hsl(220 15% 90%);
+            --input: hsl(220 15% 90%);
+            --ring: hsl(220 80% 35%);
+            --radius: 0.5rem;
+        }
+        
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-foreground font-sans smooth-scroll">
+    <!-- @COMPONENT: NavigationHeader -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-border z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-primary">LexPhysics</h1>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium">Home</a>
+                        <a href="#about" class="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium">About</a>
+                        <a href="#services" class="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium">Services</a>
+                        <a href="#materials" class="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium">Materials</a>
+                        <a href="#team" class="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium">Team</a>
+                        <a href="#testimonials" class="text-muted-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium">Success Stories</a>
+                        <a href="#contact" class="bg-primary text-primary-foreground hover:bg-primary/90 transition-colors duration-200 px-4 py-2 rounded-md text-sm font-medium">Contact Us</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-muted-foreground hover:text-primary focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: NavigationHeader -->
+
+    <!-- @COMPONENT: HeroSection -->
+    <section id="home" class="pt-16">
+        <div class="gradient-bg text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-8">
+                        <div class="space-y-4">
+                            <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                                Master Physics with 
+                                <span class="text-accent">Expert Guidance</span>
+                            </h1>
+                            <p class="text-xl text-blue-100 leading-relaxed">
+                                From elementary concepts to AP Physics and competition prep, LexPhysics provides personalized tutoring and comprehensive study materials to help students excel in physics.
+                            </p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <button class="bg-accent hover:bg-accent/90 text-accent-foreground px-8 py-4 rounded-lg font-semibold text-lg transition-colors duration-200">
+                                Start Learning Today
+                            </button>
+                            <button class="border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-4 rounded-lg font-semibold text-lg transition-colors duration-200">
+                                Explore Services
+                            </button>
+                        </div>
+                        <div class="grid grid-cols-3 gap-8 pt-8">
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-accent">500+</div>
+                                <div class="text-blue-100">Students Helped</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-accent">95%</div>
+                                <div class="text-blue-100">Success Rate</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl font-bold text-accent">10+</div>
+                                <div class="text-blue-100">Years Experience</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:flex justify-center">
+                        <!-- Modern students studying physics with equations and lab equipment -->
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" alt="Students studying physics with modern equipment" class="rounded-2xl shadow-2xl w-full max-w-md" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: HeroSection -->
+
+    <!-- @COMPONENT: AboutSection -->
+    <section id="about" class="py-24 bg-muted/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">About LexPhysics</h2>
+                <p class="text-xl text-muted-foreground max-w-3xl mx-auto">
+                    Dedicated to making physics accessible and engaging for students at every level
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-semibold text-foreground">Our Mission</h3>
+                    <p class="text-lg text-muted-foreground leading-relaxed">
+                        At LexPhysics, we believe that every student can excel in physics with the right guidance and resources. Our organization was founded to bridge the gap between complex physics concepts and student understanding, providing personalized tutoring and comprehensive study materials.
+                    </p>
+                    <p class="text-lg text-muted-foreground leading-relaxed">
+                        We specialize in supporting students from elementary through high school levels, including Advanced Placement (AP) Physics courses and physics competition preparation. Our expert instructors bring years of teaching experience and advanced degrees in physics and related fields.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 pt-6">
+                        <div class="text-center p-6 bg-white rounded-lg border border-border">
+                            <i class="fas fa-graduation-cap text-3xl text-primary mb-3"></i>
+                            <h4 class="font-semibold text-foreground">Expert Instructors</h4>
+                            <p class="text-sm text-muted-foreground">PhD-level physics educators</p>
+                        </div>
+                        <div class="text-center p-6 bg-white rounded-lg border border-border">
+                            <i class="fas fa-users text-3xl text-secondary mb-3"></i>
+                            <h4 class="font-semibold text-foreground">Personalized Learning</h4>
+                            <p class="text-sm text-muted-foreground">Tailored to each student's needs</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="space-y-6">
+                    <!-- Physics classroom with equations on whiteboard -->
+                    <img src="https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=500" alt="Physics classroom with equations on whiteboard" class="rounded-xl shadow-lg w-full" />
+                    
+                    <div class="bg-white p-6 rounded-xl border border-border">
+                        <h4 class="text-xl font-semibold text-foreground mb-4">Our Approach</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span class="text-muted-foreground">Interactive problem-solving sessions</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span class="text-muted-foreground">Real-world physics applications</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span class="text-muted-foreground">Comprehensive exam preparation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span class="text-muted-foreground">Continuous progress tracking</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: AboutSection -->
+
+    <!-- @COMPONENT: ServicesSection -->
+    <section id="services" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Our Services</h2>
+                <p class="text-xl text-muted-foreground max-w-3xl mx-auto">
+                    Comprehensive physics education tailored to every student's academic level and goals
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Elementary Physics -->
+                <div class="bg-white p-8 rounded-xl border border-border hover:shadow-lg transition-shadow duration-300">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-atom text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-foreground mb-2">Elementary Physics</h3>
+                        <p class="text-muted-foreground">Grades 3-6</p>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Basic concepts of motion and forces</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Simple machines and energy</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Fun experiments and demonstrations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Building scientific curiosity</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-primary text-primary-foreground py-3 px-4 rounded-lg font-medium hover:bg-primary/90 transition-colors duration-200">
+                        Learn More
+                    </button>
+                </div>
+
+                <!-- Middle School Physics -->
+                <div class="bg-white p-8 rounded-xl border border-border hover:shadow-lg transition-shadow duration-300">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-flask text-2xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-foreground mb-2">Middle School Physics</h3>
+                        <p class="text-muted-foreground">Grades 7-8</p>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Kinematics and dynamics</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Heat, sound, and light</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Electricity and magnetism basics</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Laboratory skills development</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-secondary text-secondary-foreground py-3 px-4 rounded-lg font-medium hover:bg-secondary/90 transition-colors duration-200">
+                        Learn More
+                    </button>
+                </div>
+
+                <!-- High School Physics -->
+                <div class="bg-white p-8 rounded-xl border border-border hover:shadow-lg transition-shadow duration-300">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-rocket text-2xl text-accent"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-foreground mb-2">High School Physics</h3>
+                        <p class="text-muted-foreground">Grades 9-12</p>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Classical mechanics</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Electromagnetism</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Thermodynamics and waves</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Modern physics concepts</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-accent text-accent-foreground py-3 px-4 rounded-lg font-medium hover:bg-accent/90 transition-colors duration-200">
+                        Learn More
+                    </button>
+                </div>
+
+                <!-- AP Physics -->
+                <div class="bg-white p-8 rounded-xl border border-border hover:shadow-lg transition-shadow duration-300 md:col-span-2 lg:col-span-1">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-medal text-2xl text-primary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-foreground mb-2">AP Physics</h3>
+                        <p class="text-muted-foreground">AP Physics 1, 2, C</p>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Comprehensive exam preparation</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Practice tests and FRQ sessions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">College-level problem solving</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Laboratory report writing</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-primary text-primary-foreground py-3 px-4 rounded-lg font-medium hover:bg-primary/90 transition-colors duration-200">
+                        Learn More
+                    </button>
+                </div>
+
+                <!-- Physics Competitions -->
+                <div class="bg-white p-8 rounded-xl border border-border hover:shadow-lg transition-shadow duration-300 md:col-span-2 lg:col-span-1">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-trophy text-2xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-foreground mb-2">Competition Prep</h3>
+                        <p class="text-muted-foreground">Physics Olympiad, F=ma</p>
+                    </div>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Advanced problem-solving strategies</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Competition-specific preparation</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Mock competitions and timing</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-accent mt-1 mr-3 text-sm"></i>
+                            <span class="text-sm text-muted-foreground">Olympiad-level concepts</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-secondary text-secondary-foreground py-3 px-4 rounded-lg font-medium hover:bg-secondary/90 transition-colors duration-200">
+                        Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ServicesSection -->
+
+    <!-- @COMPONENT: StudyMaterialsSection -->
+    <section id="materials" class="py-24 bg-muted/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Study Materials</h2>
+                <p class="text-xl text-muted-foreground max-w-3xl mx-auto">
+                    Comprehensive resources designed to enhance learning and support student success
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-xl border border-border text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-book text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-foreground mb-2">Study Guides</h3>
+                    <p class="text-muted-foreground text-sm mb-4">Comprehensive topic summaries and concept explanations</p>
+                    <span class="text-accent font-medium text-sm">50+ Guides Available</span>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-border text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-calculator text-2xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-foreground mb-2">Problem Sets</h3>
+                    <p class="text-muted-foreground text-sm mb-4">Carefully curated practice problems with detailed solutions</p>
+                    <span class="text-accent font-medium text-sm">1000+ Problems</span>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-border text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-video text-2xl text-accent"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-foreground mb-2">Video Tutorials</h3>
+                    <p class="text-muted-foreground text-sm mb-4">Step-by-step explanations of complex concepts</p>
+                    <span class="text-accent font-medium text-sm">200+ Videos</span>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-border text-center hover:shadow-lg transition-shadow duration-300">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-flask text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold text-foreground mb-2">Lab Experiments</h3>
+                    <p class="text-muted-foreground text-sm mb-4">Virtual and physical experiment guides</p>
+                    <span class="text-accent font-medium text-sm">75+ Experiments</span>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-white rounded-2xl border border-border p-8">
+                <div class="grid lg:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-foreground mb-4">Interactive Learning Platform</h3>
+                        <p class="text-muted-foreground mb-6">
+                            Access our comprehensive online platform featuring interactive simulations, adaptive practice problems, and progress tracking tools designed to make physics engaging and accessible.
+                        </p>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i>
+                                <span class="text-muted-foreground">Interactive physics simulations</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i>
+                                <span class="text-muted-foreground">Adaptive learning algorithms</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i>
+                                <span class="text-muted-foreground">Real-time progress tracking</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-accent mr-3"></i>
+                                <span class="text-muted-foreground">Mobile-friendly access</span>
+                            </div>
+                        </div>
+                        <button class="mt-6 bg-primary text-primary-foreground px-6 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors duration-200">
+                            Explore Platform
+                        </button>
+                    </div>
+                    <div>
+                        <!-- Students using tablets and computers for online learning -->
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" alt="Students using tablets and computers for online learning" class="rounded-xl shadow-lg w-full" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: StudyMaterialsSection -->
+
+    <!-- @COMPONENT: TeamSection -->
+    <section id="team" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Meet Our Expert Team</h2>
+                <p class="text-xl text-muted-foreground max-w-3xl mx-auto">
+                    Our instructors bring advanced degrees, research experience, and a passion for teaching physics
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Instructor 1 -->
+                <div class="bg-white rounded-xl border border-border overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <!-- Professional headshot of physics professor with warm smile -->
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300" alt="Dr. Sarah Chen - Lead Physics Instructor" class="w-full h-64 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-foreground mb-1">Dr. Sarah Chen</h3>
+                        <p class="text-secondary font-medium mb-3">Lead Physics Instructor</p>
+                        <p class="text-muted-foreground text-sm mb-4">PhD in Theoretical Physics from MIT. 15+ years teaching experience including AP Physics and competition preparation.</p>
+                        <div class="space-y-2">
+                            <div class="flex items-center text-sm text-muted-foreground">
+                                <i class="fas fa-graduation-cap mr-2 text-primary"></i>
+                                PhD Theoretical Physics, MIT
+                            </div>
+                            <div class="flex items-center text-sm text-muted-foreground">
+                                <i class="fas fa-award mr-2 text-accent"></i>
+                                15+ Years Teaching Experience
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instructor 2 -->
+                <div class="bg-white rounded-xl border border-border overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <!-- Professional headshot of male physics teacher -->
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300" alt="Dr. Michael Rodriguez - AP Physics Specialist" class="w-full h-64 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-foreground mb-1">Dr. Michael Rodriguez</h3>
+                        <p class="text-secondary font-medium mb-3">AP Physics Specialist</p>
+                        <p class="text-muted-foreground text-sm mb-4">PhD in Experimental Physics from Caltech. Former AP Physics exam reader with expertise in mechanics and E&M.</p>
+                        <div class="space-y-2">
+                            <div class="flex items-center text-sm text-muted-foreground">
+                                <i class="fas fa-graduation-cap mr-2 text-primary"></i>
+                                PhD Experimental Physics, Caltech
+                            </div>
+                            <div class="flex items-center text-sm text-muted-foreground">
+                                <i class="fas fa-award mr-2 text-accent"></i>
+                                AP Exam Reader & Consultant
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instructor 3 -->
+                <div class="bg-white rounded-xl border border-border overflow-hidden hover:shadow-lg transition-shadow duration-300">
+                    <!-- Professional headshot of female physics instructor -->
+                    <img src="https://pixabay.com/get/gfe0a40a9de0faf94baa0cc8e2d2929ef33396279f23259924e11f15977de95676a2453a25dc2643fc35cc09bb823bfc2409a423f084175c63b1ea6b58b015cff_1280.jpg" alt="Dr. Emma Thompson - Competition Coach" class="w-full h-64 object-cover" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-foreground mb-1">Dr. Emma Thompson</h3>
+                        <p class="text-secondary font-medium mb-3">Competition Coach</p>
+                        <p class="text-muted-foreground text-sm mb-4">PhD in Astrophysics from Harvard. International Physics Olympiad coach with multiple gold medal students.</p>
+                        <div class="space-y-2">
+                            <div class="flex items-center text-sm text-muted-foreground">
+                                <i class="fas fa-graduation-cap mr-2 text-primary"></i>
+                                PhD Astrophysics, Harvard
+                            </div>
+                            <div class="flex items-center text-sm text-muted-foreground">
+                                <i class="fas fa-trophy mr-2 text-accent"></i>
+                                Olympiad Coach & Mentor
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 text-center">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-xl border border-border">
+                        <div class="text-3xl font-bold text-primary mb-2">100%</div>
+                        <div class="text-muted-foreground">PhD-Level Instructors</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-border">
+                        <div class="text-3xl font-bold text-secondary mb-2">25+</div>
+                        <div class="text-muted-foreground">Years Combined Experience</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-border">
+                        <div class="text-3xl font-bold text-accent mb-2">50+</div>
+                        <div class="text-muted-foreground">Published Research Papers</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: TeamSection -->
+
+    <!-- @COMPONENT: TestimonialsSection -->
+    <section id="testimonials" class="py-24 bg-muted/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Student Success Stories</h2>
+                <p class="text-xl text-muted-foreground max-w-3xl mx-auto">
+                    Hear from students and parents about their transformative physics learning experience
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-6 rounded-xl border border-border">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-accent">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-muted-foreground mb-4 italic">
+                        "LexPhysics helped me go from struggling with basic concepts to scoring a 5 on AP Physics C. The personalized attention and clear explanations made all the difference."
+                    </p>
+                    <div class="flex items-center">
+                        <!-- Student headshot - happy teenager -->
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=80" alt="Alex Chen - Student" class="w-12 h-12 rounded-full mr-3 object-cover" />
+                        <div>
+                            <div class="font-semibold text-foreground">Alex Chen</div>
+                            <div class="text-sm text-muted-foreground">AP Physics C Student</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-6 rounded-xl border border-border">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-accent">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-muted-foreground mb-4 italic">
+                        "My daughter was intimidated by physics until she started with LexPhysics. Now she's considering a physics major in college! The instructors are patient and encouraging."
+                    </p>
+                    <div class="flex items-center">
+                        <!-- Parent headshot - middle-aged woman -->
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b669ad11?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=80" alt="Maria Rodriguez - Parent" class="w-12 h-12 rounded-full mr-3 object-cover" />
+                        <div>
+                            <div class="font-semibold text-foreground">Maria Rodriguez</div>
+                            <div class="text-sm text-muted-foreground">Parent</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-6 rounded-xl border border-border">
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-accent">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-muted-foreground mb-4 italic">
+                        "Thanks to LexPhysics competition prep, I qualified for the International Physics Olympiad. The advanced problem-solving techniques were invaluable."
+                    </p>
+                    <div class="flex items-center">
+                        <!-- Student headshot - confident teenager -->
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=80" alt="David Kim - Competition Student" class="w-12 h-12 rounded-full mr-3 object-cover" />
+                        <div>
+                            <div class="font-semibold text-foreground">David Kim</div>
+                            <div class="text-sm text-muted-foreground">Physics Olympiad Qualifier</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-white rounded-2xl border border-border p-8">
+                <div class="text-center">
+                    <h3 class="text-2xl font-semibold text-foreground mb-6">Our Results Speak for Themselves</h3>
+                    <div class="grid md:grid-cols-4 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">95%</div>
+                            <div class="text-muted-foreground">Students Improve Grades</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-secondary mb-2">4.8</div>
+                            <div class="text-muted-foreground">Average AP Score</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-accent mb-2">85%</div>
+                            <div class="text-muted-foreground">Score 4+ on AP Exams</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">50+</div>
+                            <div class="text-muted-foreground">Competition Qualifiers</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: TestimonialsSection -->
+
+    <!-- @COMPONENT: ContactSection -->
+    <section id="contact" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-foreground mb-4">Get Started Today</h2>
+                <p class="text-xl text-muted-foreground max-w-3xl mx-auto">
+                    Ready to excel in physics? Contact us to schedule a consultation and discover how we can help you achieve your goals.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-foreground mb-6">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fas fa-phone text-primary"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-foreground">Phone</div>
+                                    <div class="text-muted-foreground">(555) 123-PHYSICS</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fas fa-envelope text-secondary"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-foreground">Email</div>
+                                    <div class="text-muted-foreground">info@lexphysics.com</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-accent/10 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fas fa-map-marker-alt text-accent"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium text-foreground">Address</div>
+                                    <div class="text-muted-foreground">123 Physics Lane, Education City, EC 12345</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="text-lg font-semibold text-foreground mb-4">Office Hours</h4>
+                        <div class="space-y-2">
+                            <div class="flex justify-between">
+                                <span class="text-muted-foreground">Monday - Friday</span>
+                                <span class="text-foreground">9:00 AM - 8:00 PM</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-muted-foreground">Saturday</span>
+                                <span class="text-foreground">9:00 AM - 5:00 PM</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-muted-foreground">Sunday</span>
+                                <span class="text-foreground">12:00 PM - 5:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl border border-border">
+                    <h3 class="text-xl font-semibold text-foreground mb-6">Schedule a Consultation</h3>
+                    <form class="space-y-6" data-mock="true">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-foreground mb-2">First Name</label>
+                                <input type="text" class="w-full px-3 py-2 border border-input rounded-md focus:ring-2 focus:ring-ring focus:border-transparent" placeholder="Enter first name" data-mock="true" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-foreground mb-2">Last Name</label>
+                                <input type="text" class="w-full px-3 py-2 border border-input rounded-md focus:ring-2 focus:ring-ring focus:border-transparent" placeholder="Enter last name" data-mock="true" />
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-foreground mb-2">Email</label>
+                            <input type="email" class="w-full px-3 py-2 border border-input rounded-md focus:ring-2 focus:ring-ring focus:border-transparent" placeholder="Enter email address" data-mock="true" />
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-foreground mb-2">Phone</label>
+                            <input type="tel" class="w-full px-3 py-2 border border-input rounded-md focus:ring-2 focus:ring-ring focus:border-transparent" placeholder="Enter phone number" data-mock="true" />
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-foreground mb-2">Student Grade Level</label>
+                            <select class="w-full px-3 py-2 border border-input rounded-md focus:ring-2 focus:ring-ring focus:border-transparent" data-mock="true">
+                                <option>Select grade level</option>
+                                <option>Elementary (3-6)</option>
+                                <option>Middle School (7-8)</option>
+                                <option>High School (9-12)</option>
+                                <option>AP Physics</option>
+                                <option>Competition Prep</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-foreground mb-2">Areas of Interest</label>
+                            <div class="space-y-2">
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2" data-mock="true" />
+                                    <span class="text-muted-foreground">General Physics Tutoring</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2" data-mock="true" />
+                                    <span class="text-muted-foreground">AP Physics Preparation</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2" data-mock="true" />
+                                    <span class="text-muted-foreground">Competition Training</span>
+                                </label>
+                                <label class="flex items-center">
+                                    <input type="checkbox" class="mr-2" data-mock="true" />
+                                    <span class="text-muted-foreground">Study Materials Access</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-foreground mb-2">Additional Comments</label>
+                            <textarea rows="4" class="w-full px-3 py-2 border border-input rounded-md focus:ring-2 focus:ring-ring focus:border-transparent" placeholder="Tell us about your physics learning goals..." data-mock="true"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-primary text-primary-foreground py-3 px-4 rounded-lg font-medium hover:bg-primary/90 transition-colors duration-200">
+                            Schedule Consultation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ContactSection -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-foreground text-background py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4">LexPhysics</h3>
+                    <p class="text-gray-300 mb-4 max-w-md">
+                        Empowering students to excel in physics through expert instruction, personalized tutoring, and comprehensive study materials.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Elementary Physics</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Middle School Physics</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">High School Physics</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">AP Physics</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Competition Prep</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Study Guides</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Practice Problems</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Video Tutorials</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Lab Experiments</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-200">Learning Platform</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-300">
+                    © 2024 LexPhysics. All rights reserved. | 
+                    <a href="#" class="hover:text-white transition-colors duration-200">Privacy Policy</a> | 
+                    <a href="#" class="hover:text-white transition-colors duration-200">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        // Simple smooth scrolling for navigation links
+        (function() {
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+                    
+                    if (targetSection) {
+                        const offsetTop = targetSection.offsetTop - 80; // Account for fixed nav
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // TODO: Implement form submission logic
+            // TODO: Add mobile menu toggle functionality
+            // TODO: Implement contact form validation and submission
+        })();
+    </script>
+</body>
+</html>
